@@ -211,15 +211,17 @@
     }
     return null;
   }
+  // a desk lit by the visitor (not by the page) is announced, so the first-look guide (door-intro.js) can follow the choice
+  function userLight(d) { light(d); try { window.dispatchEvent(new CustomEvent('cvh:door-lit', { detail: { door: d } })); } catch (e) {} }
   hero.addEventListener('pointermove', function (e) {
     if ((committed && !top) || e.pointerType === 'touch') return;
     var d = zoneAt(e.clientX, e.clientY);
-    if (d) light(d);
+    if (d) userLight(d);
   });
   labels.forEach(function (a) {
     var d = a.getAttribute('data-door');
-    a.addEventListener('pointerenter', function () { if (!committed || top) light(d); });
-    a.addEventListener('focus', function () { if (!committed || top) light(d); });
+    a.addEventListener('pointerenter', function () { if (!committed || top) userLight(d); });
+    a.addEventListener('focus', function () { if (!committed || top) userLight(d); });
     a.addEventListener('click', function (e) {
       if (page.classList.contains('cvh-door-static')) return;      // plain link to the page
       e.preventDefault();
@@ -288,11 +290,26 @@
   // swapped doors at the top of the page: this load is that desk, picked already
   var again = false;
   try { again = !!asked && sessionStorage.getItem('cvh.door.again') === asked; sessionStorage.removeItem('cvh.door.again'); } catch (e) {}
+  // a first visit (no remembered door, no ?door=, the first-look guide not yet seen) gets the guide; on phones and with
+  // reduced motion the automatic pick waits for its choice. A scroll still goes straight in on the lit desk, so a page
+  // whose guide never loads is never stuck.
+  var firstLook = false;
+  try { firstLook = !asked && !saved && !midFlight && !again && !localStorage.getItem('cvh.intro.seen'); } catch (e) {}
+  if (/[?&]intro=1(&|$)/.test(location.search) && !midFlight) firstLook = true;    // ?intro=1 shows the guide again (review and support)
+  var held = false;
   light(lit, true);
-  if (!desktop.matches || motion.matches || midFlight || again) commit(lit);
+  if (!desktop.matches || motion.matches || midFlight || again) {
+    if (firstLook) { held = true; page.classList.add('cvh-door-hold'); } else commit(lit);
+  }
   // a window narrowed to phone width before a pick has no flight to choose either
   var noFlight = function () { if (!committed && (!desktop.matches || motion.matches)) commit(lit); };
   if (desktop.addEventListener) { desktop.addEventListener('change', noFlight); motion.addEventListener('change', noFlight); }
 
-  window.CVH_DOOR = { lit: function () { return lit; }, light: light, commit: commit, committed: function () { return committed; }, started: function () { return started; } };
+  // where a desk sits on screen right now (fy: a height on the 16:9 frame; the laptop screens are at about 0.57)
+  function point(d, fy) {
+    var g = geo(), k = DOORS[d]; if (!k || !g.r.width) return null;
+    return { x: g.r.left + g.x(k.fx), y: g.r.top + g.y(fy == null ? k.fy : fy), scale: g.r.width / FRAME.w };
+  }
+  window.CVH_DOOR = { lit: function () { return lit; }, light: light, commit: commit, committed: function () { return committed; }, started: function () { return started; },
+    point: point, firstLook: firstLook, held: function () { return held && !committed; } };
 })();
