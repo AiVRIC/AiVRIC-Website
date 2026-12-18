@@ -40,7 +40,7 @@ window.CVH_CONTENT = {
   ],
   ACC_START: {
     items: [
-      { t: '1. Start free with CloudSignals.', d: 'Connect a cloud with read-only connectors and your first posture lands the same week. No card, no call.', img: 'partner/start-1.jpg' },
+      { t: '1. Start free with Enterprise Vision.', d: 'Your own private workspace. Connect your first source with read-only connectors and see where you stand the same week. No card, no call.', img: 'partner/start-1.jpg' },
       { t: '2. Your program takes shape.', d: 'Leadership sets the risk appetite, the control baseline goes in once, and the frameworks you answer to are crosswalked to it.', img: 'partner/start-2.jpg' },
       { t: '3. The work gets names and clocks.', d: 'Findings become a Plan of Action & Milestones with owners and dates; nothing waits in a spreadsheet.', img: 'partner/start-3.jpg' },
       { t: '4. Your first business review.', d: 'A frozen, print-ready ROAR with your name on the cover, and a trust page to share when a customer asks.', img: 'partner/start-4.jpg' }
