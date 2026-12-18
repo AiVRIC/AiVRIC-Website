@@ -146,7 +146,7 @@
 			if (!$('.mobile-menu .msn-launch-cta').length) {
 				$('.mobile-menu .nav-logo').after(
 					'<div class="msn-launch-cta">'
-					+ '<a href="https://gcp-defense.aivric.com/sign-up?plan=pkg-cloudsignals-free&source=aivric_website" class="msn-launch-btn">'
+					+ '<a href="https://vision.aivric.com/sign-up?plan=enterprise-vision-free&source=aivric_website" class="msn-launch-btn">'
 					+ '<i class="fas fa-rocket"></i> Launch For Free'
 					+ '</a></div>'
 				);

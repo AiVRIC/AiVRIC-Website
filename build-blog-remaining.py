@@ -494,7 +494,7 @@ CSPM_BODY = """
       <div class="ba-sidebar-cta-icon"><i class="fas fa-cloud"></i></div>
       <h4>Start Your CSPM Baseline</h4>
       <p>Connect your cloud accounts and get a risk-scored posture baseline across all frameworks in minutes.</p>
-      <a href="https://gcp-defense.aivric.com/sign-up?plan=pkg-cloudsignals-free&source=blog_cspm">Try CloudSignals Free &rarr;</a>
+      <a href="https://vision.aivric.com/sign-up?plan=enterprise-vision-free&source=blog_cspm">Try CloudSignals Free &rarr;</a>
     </div>
 
     <div class="ba-sidebar-card">
@@ -536,7 +536,7 @@ CSPM_BODY = """
   <h2>Your cloud estate, always in posture.<br>Always audit-ready.</h2>
   <p>AiVRIC CloudSignals+RiskOps connects to every cloud account, continuously evaluates posture across 200+ checks, and maps every finding to SOC 2, PCI DSS, ISO 27001, and CMMC automatically.</p>
   <div class="ba-cta-banner-actions">
-    <a href="https://gcp-defense.aivric.com/sign-up?plan=pkg-cloudsignals-free&source=blog_cspm" class="ba-btn-primary"><i class="fas fa-rocket"></i>&nbsp;Start Free</a>
+    <a href="https://vision.aivric.com/sign-up?plan=enterprise-vision-free&source=blog_cspm" class="ba-btn-primary"><i class="fas fa-rocket"></i>&nbsp;Start Free</a>
     <a href="request-demo.html" class="ba-btn-ghost">Request a Demo</a>
   </div>
 </section>
@@ -730,7 +730,7 @@ HEALTHCARE_BODY = """
       <div class="ba-sidebar-cta-icon"><i class="fas fa-heartbeat"></i></div>
       <h4>Built for Regulated Industries</h4>
       <p>See how AiVRIC governs AI and cloud risk in healthcare environments with full data control.</p>
-      <a href="https://gcp-defense.aivric.com/sign-up?plan=pkg-cloudsignals-free&source=blog_healthcare">Try CloudSignals Free &rarr;</a>
+      <a href="https://vision.aivric.com/sign-up?plan=enterprise-vision-free&source=blog_healthcare">Try CloudSignals Free &rarr;</a>
     </div>
 
     <div class="ba-sidebar-card">
@@ -772,7 +772,7 @@ HEALTHCARE_BODY = """
   <h2>Govern AI and cloud risk<br>without slowing innovation.</h2>
   <p>AiVRIC gives healthcare organizations the continuous posture monitoring, AI model governance, and audit-ready evidence needed to deploy AI with confidence — fully hosted in your own environment.</p>
   <div class="ba-cta-banner-actions">
-    <a href="https://gcp-defense.aivric.com/sign-up?plan=pkg-cloudsignals-free&source=blog_healthcare" class="ba-btn-primary"><i class="fas fa-rocket"></i>&nbsp;Start Free</a>
+    <a href="https://vision.aivric.com/sign-up?plan=enterprise-vision-free&source=blog_healthcare" class="ba-btn-primary"><i class="fas fa-rocket"></i>&nbsp;Start Free</a>
     <a href="/request-demo.html" class="ba-btn-ghost">Request a Demo</a>
   </div>
 </section>

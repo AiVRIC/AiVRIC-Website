@@ -637,7 +637,7 @@ ARTICLE_1_BODY = """
       <div class="ba-sidebar-cta-icon"><i class="fas fa-shield-alt"></i></div>
       <h4>See Continuous Compliance in Action</h4>
       <p>Connect your cloud accounts and get a real-time compliance posture in minutes.</p>
-      <a href="https://gcp-defense.aivric.com/sign-up?plan=pkg-cloudsignals-free&source=blog_article">Try CloudSignals Free &rarr;</a>
+      <a href="https://vision.aivric.com/sign-up?plan=enterprise-vision-free&source=blog_article">Try CloudSignals Free &rarr;</a>
     </div>
 
     <div class="ba-sidebar-card">
@@ -683,7 +683,7 @@ ARTICLE_1_BODY = """
   <h2>Stop auditing once a year.<br>Start complying every day.</h2>
   <p>AiVRIC CloudSignals+RiskOps gives you real-time posture, automated evidence, and AI-generated insights across every cloud account and framework.</p>
   <div class="ba-cta-banner-actions">
-    <a href="https://gcp-defense.aivric.com/sign-up?plan=pkg-cloudsignals-free&source=blog_article" class="ba-btn-primary"><i class="fas fa-rocket"></i>&nbsp;Start Free</a>
+    <a href="https://vision.aivric.com/sign-up?plan=enterprise-vision-free&source=blog_article" class="ba-btn-primary"><i class="fas fa-rocket"></i>&nbsp;Start Free</a>
     <a href="request-demo.html" class="ba-btn-ghost">Request a Demo</a>
   </div>
 </section>
@@ -888,7 +888,7 @@ ARTICLE_2_BODY = """
       <div class="ba-sidebar-cta-icon"><i class="fas fa-code-branch"></i></div>
       <h4>Automate Your Security Pipeline</h4>
       <p>Connect your cloud accounts and get automated posture checks running in your CI/CD pipeline today.</p>
-      <a href="https://gcp-defense.aivric.com/sign-up?plan=pkg-cloudsignals-free&source=blog_devsecops">Start Free &rarr;</a>
+      <a href="https://vision.aivric.com/sign-up?plan=enterprise-vision-free&source=blog_devsecops">Start Free &rarr;</a>
     </div>
 
     <div class="ba-sidebar-card">
@@ -933,7 +933,7 @@ ARTICLE_2_BODY = """
   <h2>Security that ships with your product,<br>not after it.</h2>
   <p>AiVRIC plugs directly into your DevOps toolchain — CI/CD pipelines, cloud accounts, and ticketing systems — to make continuous security checks invisible and automatic.</p>
   <div class="ba-cta-banner-actions">
-    <a href="https://gcp-defense.aivric.com/sign-up?plan=pkg-cloudsignals-free&source=blog_devsecops" class="ba-btn-primary"><i class="fas fa-rocket"></i>&nbsp;Start Free</a>
+    <a href="https://vision.aivric.com/sign-up?plan=enterprise-vision-free&source=blog_devsecops" class="ba-btn-primary"><i class="fas fa-rocket"></i>&nbsp;Start Free</a>
     <a href="request-demo.html" class="ba-btn-ghost">Request a Demo</a>
   </div>
 </section>
@@ -1140,7 +1140,7 @@ ARTICLE_3_BODY = """
       <div class="ba-sidebar-cta-icon"><i class="fas fa-brain"></i></div>
       <h4>See AI Compliance in Action</h4>
       <p>Watch AiVRIC map your cloud findings to SOC 2, ISO 27001, and PCI DSS automatically — in real time.</p>
-      <a href="https://gcp-defense.aivric.com/sign-up?plan=pkg-cloudsignals-free&source=blog_ai_compliance">Try CloudSignals Free &rarr;</a>
+      <a href="https://vision.aivric.com/sign-up?plan=enterprise-vision-free&source=blog_ai_compliance">Try CloudSignals Free &rarr;</a>
     </div>
 
     <div class="ba-sidebar-card">
@@ -1185,7 +1185,7 @@ ARTICLE_3_BODY = """
   <h2>Let AI handle the heavy lifting.<br>You focus on strategy.</h2>
   <p>AiVRIC combines AI-driven analytics, continuous monitoring, and framework-aware automation into one platform — so your team spends less time on evidence collection and more time on the work that matters.</p>
   <div class="ba-cta-banner-actions">
-    <a href="https://gcp-defense.aivric.com/sign-up?plan=pkg-cloudsignals-free&source=blog_ai_compliance" class="ba-btn-primary"><i class="fas fa-rocket"></i>&nbsp;Start Free</a>
+    <a href="https://vision.aivric.com/sign-up?plan=enterprise-vision-free&source=blog_ai_compliance" class="ba-btn-primary"><i class="fas fa-rocket"></i>&nbsp;Start Free</a>
     <a href="request-demo.html" class="ba-btn-ghost">Request a Demo</a>
   </div>
 </section>

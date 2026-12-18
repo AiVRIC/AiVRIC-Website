@@ -1,7 +1,7 @@
 from pathlib import Path
 
 SITE = Path(r"C:\Projects\AiVRIC-Website")
-FREE_URL = "https://gcp-defense.aivric.com/sign-up?plan=pkg-cloudsignals-free&source=aivric_website"
+FREE_URL = "https://vision.aivric.com/sign-up?plan=enterprise-vision-free&source=aivric_website"
 CALENDLY = "https://calendly.com/aivric-sales/aivric-walkthrough-demo"
 
 OLD_ONE = f'href="{CALENDLY}" class="theme-btn-one">Request a Demo</a>'

@@ -88,7 +88,7 @@ VE_PLATFORM_FILM = """
       <div class="ve-chip ve-chip-3"><i class="fas fa-check-circle"></i>&nbsp;SOC 2 evidence captured</div>
     </div>
     <div class="ve-cta-row">
-      <a href="https://gcp-defense.aivric.com/sign-up?plan=pkg-cloudsignals-free&amp;source=platform_film" class="ve-btn primary"><i class="fas fa-rocket"></i>&nbsp;Try it free</a>
+      <a href="https://vision.aivric.com/sign-up?plan=enterprise-vision-free&amp;source=platform_film" class="ve-btn primary"><i class="fas fa-rocket"></i>&nbsp;Try it free</a>
       <a href="request-demo.html" class="ve-btn ghost">Schedule a live walkthrough</a>
     </div>
   </div>
@@ -167,7 +167,7 @@ VE_DASHBOARD_SHOWCASE = """
       </div>
     </div>
     <div class="ve-cta-row">
-      <a href="https://gcp-defense.aivric.com/sign-up?plan=pkg-cloudsignals-free&amp;source=cf_showcase" class="ve-btn primary"><i class="fas fa-rocket"></i>&nbsp;Launch free</a>
+      <a href="https://vision.aivric.com/sign-up?plan=enterprise-vision-free&amp;source=cf_showcase" class="ve-btn primary"><i class="fas fa-rocket"></i>&nbsp;Launch free</a>
       <a href="request-demo.html" class="ve-btn ghost">Request a demo</a>
     </div>
   </div>

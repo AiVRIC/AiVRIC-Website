@@ -537,7 +537,7 @@ def build_page(p):
                 <h2>{p['cta_title']}</h2>
                 <p>{p['cta_body']}</p>
                 <div class="cf-cta-actions">
-                  <a href="https://gcp-defense.aivric.com/sign-up?plan=pkg-cloudsignals-free&source=aivric_website" class="cf-btn primary" data-cloudsignals-free data-package-id="pkg-cloudsignals-free"><i class="fas fa-rocket"></i> Start free &mdash; no credit card</a>
+                  <a href="https://vision.aivric.com/sign-up?plan=enterprise-vision-free&source=aivric_website" class="cf-btn primary" data-cloudsignals-free data-package-id="pkg-cloudsignals-free"><i class="fas fa-rocket"></i> Start free &mdash; no credit card</a>
                   <a href="request-demo.html" class="cf-btn ghost">Request a demo</a>
                 </div>
               </div>
