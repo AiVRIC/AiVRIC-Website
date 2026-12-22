@@ -7,7 +7,7 @@
 
 <title>RogueAgent ASPM™ | Attack Surface &amp; Penetration Testing | AiVRIC</title>
 <meta name="robots" content="noindex, nofollow">
-<meta name="description" content="RogueAgent ASPM™ by AiVRIC — attack surface discovery, reconnaissance, vulnerability scanning, and workspace-based reporting. Now in Beta.">
+<meta name="description" content="RogueAgent ASPM™ by AiVRIC — attack surface discovery, reconnaissance, AI red teaming, and workspace-based reporting. Now in Beta.">
 
 <!-- Fav Icon -->
 <link rel="icon" href="assets/images/Aivric-favicon-logo.ico" type="image/x-icon">
@@ -328,7 +328,7 @@
 
                   <h1 class="csp-title">Your external attack surface.<br><span style="color:var(--cs-cyan);">Mapped on demand.</span></h1>
 
-                  <p class="csp-sub">RogueAgent ASPM™ brings reconnaissance, port and web scanning, and vulnerability checks for your external targets into one scoped workspace.</p>
+                  <p class="csp-sub">RogueAgent ASPM™ brings reconnaissance, AI red teaming, and findings triage for your targets into one scoped workspace.</p>
 
                   <div class="csp-notice-strip">
                     <i class="fas fa-flask"></i>
@@ -369,7 +369,6 @@
                     <ul class="csp-quick-list">
                       <li><i class="fas fa-check-circle"></i>Subdomain names from public certificate records</li>
                       <li><i class="fas fa-check-circle"></i>Passive recon: DNS and registration lookups</li>
-                      <li><i class="fas fa-check-circle"></i>naabu, httpx, and nuclei scanning</li>
                       <li><i class="fas fa-check-circle"></i>Workspace scopes with rules of engagement</li>
                       <li><i class="fas fa-check-circle"></i>One findings list with severity and CVSS context</li>
                       <li><i class="fas fa-check-circle"></i>Exportable reports (HTML, JSON, XML, CSV)</li>
@@ -397,7 +396,7 @@
             <div class="auto-container">
               <span class="csp-eyebrow">Platform Modules</span>
               <h2 class="csp-section-title">Four modules in the beta.</h2>
-              <p class="csp-section-sub">RogueAgent covers reconnaissance, scanning, vulnerability checks, and workspace management — in one workspace.</p>
+              <p class="csp-section-sub">RogueAgent covers reconnaissance, AI red teaming, findings triage, and workspace management — in one workspace.</p>
               <div class="csp-modules-grid">
                 <div class="csp-module-card" style="--mod-accent:var(--cs-cyan)">
                   <div class="csp-module-icon cyan"><i class="fas fa-search-location"></i></div>
@@ -411,22 +410,22 @@
                   </ul>
                 </div>
                 <div class="csp-module-card" style="--mod-accent:var(--cs-green)">
-                  <div class="csp-module-icon green"><i class="fas fa-satellite-dish"></i></div>
-                  <h3>Port &amp; Web Scanning</h3>
-                  <p>Find open ports and name the services behind them with naabu, then probe web services and TLS with httpx.</p>
+                  <div class="csp-module-icon green"><i class="fas fa-robot"></i></div>
+                  <h3>AI Red Teaming</h3>
+                  <p>Test AI targets with six engines, with findings mapped to OWASP LLM categories.</p>
                   <ul class="csp-module-feats">
-                    <li>Port scanning &amp; service fingerprinting</li>
-                    <li>Full port scans</li>
-                    <li>Web probing with httpx</li>
-                    <li>TLS details</li>
+                    <li>Six test engines</li>
+                    <li>Findings mapped to OWASP LLM categories</li>
+                    <li>MITRE ATLAS labels on some built-in tests</li>
+                    <li>Scoped by the workspace's rules of engagement</li>
                   </ul>
                 </div>
                 <div class="csp-module-card" style="--mod-accent:var(--cs-gold)">
                   <div class="csp-module-icon gold"><i class="fas fa-bug"></i></div>
-                  <h3>Vulnerability Scanning</h3>
-                  <p>Run nuclei checks against in-scope targets. Results land in one findings list with severity, CVSS where the check provides it, and asset context.</p>
+                  <h3>Findings &amp; Triage</h3>
+                  <p>Every finding lands in one list with severity, CVSS where the check provides it, and asset context.</p>
                   <ul class="csp-module-feats">
-                    <li>nuclei checks</li>
+                    <li>Findings export</li>
                     <li>One findings list across engines</li>
                     <li>Severity &amp; CVSS context</li>
                     <li>Triage status &amp; owner</li>
@@ -466,8 +465,8 @@
                 </div>
                 <div class="csp-cap">
                   <div class="csp-cap-icon" style="background:rgba(255,214,58,0.11);border-color:rgba(255,214,58,0.24);color:var(--cs-gold);"><i class="fas fa-shield-alt"></i></div>
-                  <h4>Web &amp; Service Scanning</h4>
-                  <p>Assess HTTP/S services, open ports, and TLS configurations with naabu, httpx, and nuclei.</p>
+                  <h4>Findings &amp; Triage</h4>
+                  <p>One findings list with severity, CVSS context, triage status, and an owner for each finding.</p>
                 </div>
                 <div class="csp-cap">
                   <div class="csp-cap-icon" style="background:rgba(167,139,250,0.11);border-color:rgba(167,139,250,0.24);color:var(--cs-purple);"><i class="fas fa-file-export"></i></div>
@@ -497,11 +496,11 @@
               <div class="csp-faq-grid">
                 <details class="csp-faq-item">
                   <summary>What scanner integrations are supported?</summary>
-                  <p>RogueAgent ASPM™ runs naabu for ports and services, httpx for web services, and nuclei for vulnerability checks, plus DNS and registration lookups.</p>
+                  <p>In the beta, RogueAgent ASPM™ runs passive reconnaissance: public certificate records, DNS, and registration lookups. Port, service, and web scanning are not part of the beta yet.</p>
                 </details>
                 <details class="csp-faq-item">
                   <summary>How does RogueAgent differ from a traditional DAST tool?</summary>
-                  <p>RogueAgent is an ASPM platform — it combines reconnaissance, port and web scanning, and vulnerability checks across every target in a workspace scope, rather than a single app.</p>
+                  <p>RogueAgent is an ASPM platform — it combines reconnaissance, AI red teaming, and findings triage across every target in a workspace scope, rather than a single app.</p>
                 </details>
                 <details class="csp-faq-item">
                   <summary>What evidence outputs are available for compliance teams?</summary>
