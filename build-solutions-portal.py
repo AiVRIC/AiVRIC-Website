@@ -6,6 +6,8 @@ animated, market-leading all-products page matching the hp- design system.
 """
 from pathlib import Path
 import re as _re
+import sys
+sys.exit("Retired: this script writes the pre-2026 page design and links to retired pages. Do not run it; edit the live pages directly.")
 
 SITE  = Path(r"C:\Projects\AiVRIC-Website")
 PAGE  = SITE / "solutions-portal.html"

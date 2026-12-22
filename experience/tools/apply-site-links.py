@@ -24,8 +24,6 @@ HOME_VISION_NEW = '<a href="experience/?skipintro=1" class="hp-btn-ghost"><i cla
 # Suite pages: link after the portal-hero paragraph
 SUITE_ROOMS = {
     'defense-suite.html': ('defense', 'Walk the Defense wing on the operations floor'),
-    'offense-suite.html': ('offense', 'Walk the Offense wing on the operations floor'),
-    'vision-suite.html': ('vision', 'Step into the Client Vision chamber'),
 }
 AIRE_ANCHOR_FILE = 'air-remediation.html'
 PORTAL_FILE = 'solutions-portal.html'
