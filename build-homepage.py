@@ -6,6 +6,8 @@ animated, market-leading design centered on CloudSignals+RiskOps (live)
 while showcasing Vision Platform as the unified data backbone.
 """
 from pathlib import Path
+import sys
+sys.exit("Retired: this script writes the pre-2026 page design and links to retired pages. Do not run it; edit the live pages directly.")
 
 SITE = Path(r"C:\Projects\AiVRIC-Website")
 INDEX = SITE / "index.html"
