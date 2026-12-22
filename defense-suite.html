@@ -182,8 +182,8 @@
                         <h4>Procurement highlights</h4>
                         <ul class="list-style-one clearfix">
                             <li>SOC 2, ISO 27001, PCI-DSS mappings.</li>
-                                        <li>SaaS, customer-hosted SaaS, or executable.</li>
-                                        <li>Integrations with SIEM, ITSM, and cloud providers.</li>
+                                        <li>SaaS or a dedicated runtime, on Google Cloud in the US.</li>
+                                        <li>Integrations with Jira, Elastic, AWS Security Hub, and cloud providers.</li>
                         </ul>
                     </div>
                     <div class="portal-replaces">
@@ -201,9 +201,7 @@
                     <ul class="portal-usecase-list">
                         <li><a href="streamline-soc2.html">SOC 2 Type II</a></li>
                         <li><a href="achieve-pci-dss.html">PCI-DSS</a></li>
-                        <li><a href="cmmc-readiness.html">CMMC Readiness</a></li>
-                        <li><a href="issues-poams.html">Issues and POA&Ms</a></li>
-                        <li><a href="security-exceptions.html">Security Exceptions</a></li>
+                        <li><a href="achieve-iso27001-compliance.html">ISO 27001</a></li>
                         <li><a href="use-case-github-security.html">DevSecOps</a></li>
                     </ul>
                 </div>
@@ -220,7 +218,7 @@
                         </div>
                         <ul>
                             <li>Centralizes control evidence and logs for audits.</li>
-                            <li>Tracks remediation activity with approvals and timestamps.</li>
+                            <li>Tracks findings over time with timestamps.</li>
                             <li>Provides executive-ready compliance reporting.</li>
                         </ul>
                     </details>
@@ -230,7 +228,7 @@
                             <strong>Requirement:</strong> Establish risk treatment controls and demonstrate ongoing effectiveness.
                         </div>
                         <ul>
-                            <li>Maps findings to control objectives and risk registers.</li>
+                            <li>Maps findings to control objectives.</li>
                             <li>Documents remediation and verification workflows.</li>
                             <li>Maintains evidence for continuous assurance.</li>
                         </ul>
@@ -241,19 +239,18 @@
                             <strong>Requirement:</strong> Monitor systems, detect misconfigurations, and document remediation actions.
                         </div>
                         <ul>
-                            <li>Flags posture gaps and policy violations in real time.</li>
+                            <li>Flags posture gaps and policy violations on every scheduled scan.</li>
                             <li>Produces audit-ready reports for assessors.</li>
                             <li>Tracks remediation with accountability.</li>
                         </ul>
                     </details>
                     <details>
-                        <summary>CMMC (Federal Contractor Readiness)</summary>
+                        <summary>NIST SP 800-171 rev 2 (on AWS)</summary>
                         <div class="portal-req">
-                            <strong>Requirement:</strong> Implement security practices and keep verifiable evidence of performance.
+                            <strong>Requirement:</strong> Protect controlled unclassified information and keep verifiable evidence of performance.
                         </div>
                         <ul>
-                            <li>Aligns controls to maturity requirements.</li>
-                            <li>Maintains POA&Ms and exception documentation.</li>
+                            <li>Maps AWS findings to NIST SP 800-171 rev 2 controls.</li>
                             <li>Supports evidence collection for audits.</li>
                         </ul>
                     </details>
@@ -264,7 +261,7 @@
                 </div>
                 <div class="portal-cap-grid">
                                 <div class="portal-cap">
-                                    <h5>CloudSignals+ RiskOps&trade;</h5>
+                                    <h5>CloudSignals</h5>
                                     <p>Multi-cloud posture management and compliance.</p>
                                 </div>
                                 <div class="portal-cap">
@@ -300,7 +297,7 @@
                         </div>
                         <div class="portal-cap">
                             <h5>Improve compliance coverage</h5>
-                            <p>Aligned to SOC 2, ISO 27001, PCI-DSS, and CMMC.</p>
+                            <p>Aligned to SOC 2, ISO 27001, PCI-DSS, and NIST 800-171 on AWS.</p>
                         </div>
                     </div>
                 </div>
@@ -312,19 +309,19 @@
                     <div class="portal-faq-list">
                         <details>
                             <summary>Deployment models</summary>
-                            <p>SaaS, customer-hosted SaaS, or private deployment options with shared controls and audit artifacts. <a href="trust.html">Review Trust Center</a>.</p>
+                            <p>AiVRIC SaaS or a dedicated runtime run by AiVRIC, both on Google Cloud in the US. Customer-hosted deployment is on the roadmap. <a href="trust.html">Review Trust Center</a>.</p>
                         </details>
                         <details>
                             <summary>Data residency &amp; retention</summary>
-                            <p>Regional data residency, configurable retention, and export/purge policies to meet governance needs. <a href="trust.html">Review Trust Center</a>.</p>
+                            <p>Customer data is hosted on Google Cloud in the US. <a href="trust.html">Review Trust Center</a>.</p>
                         </details>
                         <details>
-                            <summary>Integrations (SIEM/SOAR, ticketing, CI/CD)</summary>
-                            <p>Native connectors and APIs for SIEM/SOAR, ticketing systems, and CI/CD workflows. <a href="trust.html">Review Trust Center</a>.</p>
+                            <summary>Integrations (ticketing, security tools)</summary>
+                            <p>Jira issue creation from findings, plus exports to Elastic Security, AWS Security Hub, and cloud storage. SIEM/SOAR connectors and CI/CD plugins are on the roadmap. <a href="trust.html">Review Trust Center</a>.</p>
                         </details>
                         <details>
-                            <summary>SSO/SCIM &amp; RBAC</summary>
-                            <p>SSO and SCIM provisioning with granular RBAC for least-privilege access. <a href="trust.html">Review Trust Center</a>.</p>
+                            <summary>SSO &amp; RBAC</summary>
+                            <p>SAML 2.0 SSO with granular RBAC for least-privilege access. SCIM provisioning is on the roadmap. <a href="trust.html">Review Trust Center</a>.</p>
                         </details>
                         <details>
                             <summary>Evidence &amp; audit support</summary>
