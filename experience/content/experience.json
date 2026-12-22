@@ -445,15 +445,15 @@
           "id": "rogueagent",
           "name": "RogueAgent ASPM™",
           "status": "beta",
-          "suite": "Offense suite · Beta · GA target Q3 2026",
-          "headline": "Your enterprise attack surface. Continuously mapped.",
-          "summary": "External asset discovery, multi-mode reconnaissance, and vulnerability signal collection across cloud, web, and infrastructure, normalized into one CVSS-scored finding schema and synced to the CloudSignals risk register.",
+          "suite": "Offense suite · Beta",
+          "headline": "Your external attack surface. Mapped on demand.",
+          "summary": "Reconnaissance, port and web scanning, and vulnerability checks for your external targets, in one findings list with severity and CVSS context.",
           "capabilities": [
-            "Subdomain, IP range, and cloud asset discovery with delta tracking",
-            "OSINT, DNS, port, and service fingerprinting pipelines",
-            "Nmap, Nuclei, Subfinder, FFUF, plus commercial scanner connectors",
+            "Subdomain names from public certificate records",
+            "OSINT, DNS and registration lookups, port and service fingerprinting",
+            "naabu, httpx, and nuclei",
             "Scoped workspaces per client, business unit, or engagement",
-            "Audit-ready evidence export, RBAC, and SSO"
+            "Exportable reports, with administrator and member roles"
           ],
           "media": [
             {
