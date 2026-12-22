@@ -447,11 +447,11 @@
           "status": "beta",
           "suite": "Offense suite · Beta",
           "headline": "Your external attack surface. Mapped on demand.",
-          "summary": "Reconnaissance, port and web scanning, and vulnerability checks for your external targets, in one findings list with severity and CVSS context.",
+          "summary": "Reconnaissance and AI red teaming for your targets, in one findings list with severity and CVSS context.",
           "capabilities": [
             "Subdomain names from public certificate records",
-            "OSINT, DNS and registration lookups, port and service fingerprinting",
-            "naabu, httpx, and nuclei",
+            "OSINT, DNS, and registration lookups",
+            "AI red teaming with OWASP LLM categories",
             "Scoped workspaces per client, business unit, or engagement",
             "Exportable reports, with administrator and member roles"
           ],
