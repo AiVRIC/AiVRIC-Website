@@ -488,12 +488,7 @@
             "Findings flow directly to AIRE for remediation"
           ],
           "media": [],
-          "links": [
-            {
-              "label": "Red teaming",
-              "href": "../red-teaming.html"
-            }
-          ]
+          "links": []
         },
         {
           "id": "digital-risk",

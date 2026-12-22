@@ -27,6 +27,15 @@ exclude:
   - aivric-solution-configurator
   - academy/capture
   - experience/tools
+  # Retired pages and old site copies: kept in the repository, no longer published
+  - offense-suite.html
+  - red-teaming.html
+  - index-oldverzion.html
+  - index-2-oldverzion.html
+  - index-bu-120625.html
+  - trust-old.html
+  - aivric-enterprise
+  - aivric-new
   # Jekyll 3 replaces its default list when exclude is set, so restate the defaults
   - node_modules
   - vendor
