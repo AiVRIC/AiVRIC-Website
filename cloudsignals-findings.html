@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
 <title>Findings & Risk Signals | Prioritized Risk Intelligence | AiVRIC</title>
-<meta name="description" content="CloudSignals+RiskOps™ Findings — prioritized risk signals with business context, deduplication, evidence capture, and SIEM export.">
+<meta name="description" content="CloudSignals Findings — scored findings with asset context, raw evidence, and exports to Jira, Elastic, and AWS Security Hub.">
 <link rel="icon" href="assets/images/Aivric-favicon-logo.ico" type="image/x-icon">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
@@ -258,16 +258,16 @@ body.cf-page{
                 <div>
                   <nav class="cf-breadcrumb">
                     <a href="index.html">Home</a><span>/</span>
-                    <a href="cspm-cloudsignals.html">CloudSignals+RiskOps</a><span>/</span>
+                    <a href="cspm-cloudsignals.html">CloudSignals</a><span>/</span>
                     <span>Findings & Risk Signals</span>
                   </nav>
                   <div class="cf-badge">
                     <span class="cf-dot"></span>
-                    Available in CloudSignals+RiskOps&trade;
+                    Available in CloudSignals
                   </div>
                   <h1 class="cf-title">Every finding scored.<br>Every risk prioritized.</h1>
                   <p class="cf-sub" style="color:#ffd63a">Findings & Risk Signals</p>
-                  <p class="cf-lead">Raw scanner output becomes actionable intelligence. CloudSignals normalizes findings from every integrated scanner, scores them by business impact, and routes them to the right team.</p>
+                  <p class="cf-lead">Raw scan output becomes actionable intelligence. CloudSignals scores every finding from its own scans, adds the context of the asset it sits on, and sends it on to Jira or your security tools.</p>
                   <div class="cf-actions">
                     <a href="cloudsignals-pricing.html" class="cf-btn primary"><i class="fas fa-bolt"></i> View plans &amp; pricing</a>
                     <a href="cspm-cloudsignals.html" class="cf-btn secondary">Platform overview</a>
@@ -279,12 +279,12 @@ body.cf-page{
                   <div class="cf-aside-card">
                     <h4>What you get</h4>
                     <ul class="cf-ql">
-                  <li><i class="fas fa-check"></i>Business-context risk scoring</li>
-                  <li><i class="fas fa-check"></i>Cross-scanner deduplication</li>
+                  <li><i class="fas fa-check"></i>Severity and asset-context scoring</li>
+                  <li><i class="fas fa-check"></i>One list across every cloud</li>
                   <li><i class="fas fa-check"></i>Raw evidence artifact capture</li>
-                  <li><i class="fas fa-check"></i>Structured triage & workflow</li>
-                  <li><i class="fas fa-check"></i>Full finding timeline</li>
-                  <li><i class="fas fa-check"></i>SIEM & ticketing export</li>
+                  <li><i class="fas fa-check"></i>Mute list for accepted noise</li>
+                  <li><i class="fas fa-check"></i>First-seen and changed tracking</li>
+                  <li><i class="fas fa-check"></i>Jira, Elastic & Security Hub export</li>
                     </ul>
                   </div>
                   <a href="cloudsignals-pricing.html" class="cf-aside-link">
@@ -306,7 +306,7 @@ body.cf-page{
         <span class="ve-eyebrow-dot"></span>&nbsp;Platform Reveal
       </div>
       <h2 class="ve-h2" style="text-align:center;">The dashboard your team<br><span class="ve-grad-cyan">actually wants to open.</span></h2>
-      <p class="ve-sub centred">Every finding scored. Every risk prioritized. All your frameworks mapped automatically &mdash; in one unified, always-on workspace.</p>
+      <p class="ve-sub centred">Every finding scored. Every risk prioritized. All your frameworks mapped automatically &mdash; in one unified workspace.</p>
     </div>
     <div class="ve-ds-grid">
       <div class="ve-vid-frame ve-ds-main">
@@ -343,33 +343,33 @@ body.cf-page{
               <div class="cf-cap-grid">
               <div class="cf-cap">
                 <div class="cf-cap-icon gold"><i class="fas fa-balance-scale"></i></div>
-                <h4>Business-Context Risk Scoring</h4>
-                <p>Score findings by severity, asset criticality, and exposure. A critical finding on a dev account scores differently than on a prod payment system.</p>
+                <h4>Asset-Context Scoring</h4>
+                <p>Every finding carries its severity, and every asset a criticality rating and a 0–100 risk score, so a finding on a production payment system stands out from one on a dev account.</p>
               </div>
               <div class="cf-cap">
                 <div class="cf-cap-icon cyan"><i class="fas fa-compress-arrows-alt"></i></div>
-                <h4>Cross-Scanner Deduplication</h4>
-                <p>Merge findings from multiple integrations into canonical risk records. Stop triaging the same issue from six different sources.</p>
+                <h4>One Findings List</h4>
+                <p>Findings from every cloud, Microsoft 365, Kubernetes, and GitHub scan, in one list.</p>
               </div>
               <div class="cf-cap">
                 <div class="cf-cap-icon green"><i class="fas fa-file-invoice"></i></div>
                 <h4>Evidence Capture</h4>
-                <p>Every finding retains its raw evidence artifact — screenshot, API response, config snapshot. Auditors get reproducible proof, not just a count.</p>
+                <p>Every finding retains the raw resource data behind it. Auditors get proof, not just a count.</p>
               </div>
               <div class="cf-cap">
                 <div class="cf-cap-icon purple"><i class="fas fa-clipboard-check"></i></div>
-                <h4>Triage & Workflow</h4>
-                <p>Accept, assign, escalate, or defer findings through a structured triage workflow. Full decision audit trail for compliance.</p>
+                <h4>Mute List</h4>
+                <p>Mute the findings you have accepted so they stop cluttering your queue.</p>
               </div>
               <div class="cf-cap">
                 <div class="cf-cap-icon gold"><i class="fas fa-history"></i></div>
-                <h4>Finding Timeline</h4>
-                <p>Track how a finding was introduced, modified, and resolved over time. Link back to the commit, deployment, or config change that caused it.</p>
+                <h4>Change Tracking</h4>
+                <p>See when each finding was first seen, and which findings are new or changed since the last scan.</p>
               </div>
               <div class="cf-cap">
                 <div class="cf-cap-icon cyan"><i class="fas fa-share-alt"></i></div>
-                <h4>SIEM & Ticketing Export</h4>
-                <p>Push findings to Splunk, Chronicle, Jira, ServiceNow, or any webhook. Structured JSON schema for clean downstream ingestion.</p>
+                <h4>Jira &amp; Security Tool Export</h4>
+                <p>Create Jira issues from findings, and send findings to Elastic Security, AWS Security Hub, or S3, Azure Blob, and Google Cloud Storage.</p>
               </div>
               </div>
             </div>
@@ -383,18 +383,18 @@ body.cf-page{
               <div class="cf-steps-grid">
               <div class="cf-step">
                 <div class="cf-step-num">01</div>
-                <h4>Findings normalize automatically</h4>
-                <p>Every scanner integration feeds into a canonical finding schema — deduplicated, scored, and enriched with asset context on arrival.</p>
+                <h4>Findings land automatically</h4>
+                <p>Every scan feeds one finding schema, scored and enriched with asset context on arrival.</p>
               </div>
               <div class="cf-step">
                 <div class="cf-step-num">02</div>
                 <h4>Triage with context</h4>
-                <p>Open any finding to see its business-context score, evidence artifact, affected asset, and the compliance controls it impacts.</p>
+                <p>Open any finding to see its severity, evidence, the affected asset and its criticality, and the compliance controls it impacts.</p>
               </div>
               <div class="cf-step">
                 <div class="cf-step-num">03</div>
-                <h4>Route and track to closure</h4>
-                <p>Assign findings to owners, set SLAs, and push to your ticketing system. Track every decision in the audit trail.</p>
+                <h4>Send it on</h4>
+                <p>Create a Jira issue or export to your security tools, then confirm the fix on the next scan.</p>
               </div>
               </div>
             </div>
@@ -405,7 +405,7 @@ body.cf-page{
             <div class="auto-container">
               <span class="cf-eyebrow">Common use cases</span>
               <div class="cf-uc-row">
-              <span class="cf-uc-pill"><i class="fas fa-circle"></i>Posture drift monitoring</span>
+              <span class="cf-uc-pill"><i class="fas fa-circle"></i>Posture change monitoring</span>
               <span class="cf-uc-pill"><i class="fas fa-circle"></i>Compliance evidence</span>
               <span class="cf-uc-pill"><i class="fas fa-circle"></i>Incident investigation</span>
               <span class="cf-uc-pill"><i class="fas fa-circle"></i>Risk prioritization</span>
@@ -422,7 +422,7 @@ body.cf-page{
             <div class="auto-container">
               <div class="cf-plan-strip">
                 <div>
-                  <h3>Included in CloudSignals+RiskOps™</h3>
+                  <h3>Included in CloudSignals</h3>
                   <p>Findings & Risk Signals is available on all plans — Free, Growth, Premium, and Enterprise. Finding retention and daily scan limits scale with your tier.</p>
                 </div>
                 <div class="cf-plan-ctas">
@@ -438,7 +438,7 @@ body.cf-page{
             <div class="auto-container">
               <div class="cf-bottom-cta">
                 <h2>Turn scanner noise into risk intelligence.</h2>
-                <p>Start free and connect your first cloud account in 15 minutes. No credit card required.</p>
+                <p>Start free and connect your first cloud account today. No credit card required.</p>
                 <div class="cf-cta-actions">
                   <a href="https://vision.aivric.com/sign-up?plan=enterprise-vision-free&source=aivric_website" class="cf-btn primary" data-cloudsignals-free data-package-id="pkg-cloudsignals-free"><i class="fas fa-rocket"></i> Start free &mdash; no credit card</a>
                   <a href="request-demo.html" class="cf-btn ghost">Request a demo</a>
