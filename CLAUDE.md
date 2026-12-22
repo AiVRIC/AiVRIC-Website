@@ -116,6 +116,7 @@ These scripts mount the project directory and `~/.vercel` config into a containe
 
 ## Notes for Development
 
+- This repository is public. Never put internal notes, internal scores, client names or board item descriptions in any file, branch name, commit message or PR text. Product readiness data published here is limited to each item's key, name and label; the full source stays in the private platform repo.
 - Pages share common header/footer structure - changes to navigation/footer require updating multiple files
 - Rebranding completed (see commit ef8785e) - branding is now "AiVRIC"
 - Site uses Inter and Jost fonts from Google Fonts
