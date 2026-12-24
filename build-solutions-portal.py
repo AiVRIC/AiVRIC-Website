@@ -526,7 +526,7 @@ NEW_BODY = r"""
                     <li><i class="fas fa-check-circle"></i>Multi-region data residency</li>
                   </ul>
                   <div class="sp-pc-foot">
-                    <a href="aivric-vision-enterprise.html" class="sp-pc-link">View product details <i class="fas fa-arrow-right"></i></a>
+                    <a href="enterprise/" class="sp-pc-link">View product details <i class="fas fa-arrow-right"></i></a>
                   </div>
                 </div>
 

@@ -121,7 +121,7 @@ GF_FOOTER = """        <!-- main-footer -->
                     <li><a href="air-remediation.html">AIRE Agentic Mesh&trade;</a></li>
                     <li><a href="rogueagent.html">RogueAgent ASPM&trade;</a></li>
                     <li><a href="aivric-vision-professional.html">Vision AI Optics&trade;</a></li>
-                    <li><a href="aivric-vision-enterprise.html">Vision Enterprise</a></li>
+                    <li><a href="enterprise/">Vision Enterprise</a></li>
                     <li><a href="solutions-portal.html">All Products &rarr;</a></li>
                   </ul>
                 </div>

@@ -138,11 +138,6 @@
               "caption": "Third-party risk register"
             },
             {
-              "type": "video",
-              "src": "../academy/screenshots/clip-findings-triage.webm",
-              "caption": "Findings triage"
-            },
-            {
               "type": "image",
               "src": "media/cloudsignals/ai-security-brief.png",
               "caption": "AI Security Intelligence Brief: the executive readout"
@@ -268,10 +263,6 @@
           ],
           "links": [
             {
-              "label": "Defense suite",
-              "href": "../defense-suite.html"
-            },
-            {
               "label": "Join the beta",
               "href": "../pricing.html",
               "primary": true
@@ -367,18 +358,7 @@
             "Multi-region data residency with retention, export, and purge policies",
             "SSO, SCIM provisioning, and granular RBAC"
           ],
-          "media": [
-            {
-              "type": "image",
-              "src": "../academy/screenshots/provider-clients-list.png",
-              "caption": "Multi-tenant client list"
-            },
-            {
-              "type": "image",
-              "src": "../academy/screenshots/provider-branding-config.png",
-              "caption": "White-label branding"
-            }
-          ],
+          "media": [],
           "links": [
             {
               "label": "Vision Enterprise",
@@ -399,24 +379,8 @@
             "Launch investigations and remediation from a prompt",
             "Custom intelligence views"
           ],
-          "media": [
-            {
-              "type": "image",
-              "src": "../academy/screenshots/integration-hub.png",
-              "caption": "Integration hub feeding the Fabric"
-            },
-            {
-              "type": "image",
-              "src": "../academy/screenshots/vision-config-page.png",
-              "caption": "AI provider configuration for the Fabric"
-            }
-          ],
-          "links": [
-            {
-              "label": "Fabric Intelligence Center",
-              "href": "../fabric-intelligence-center.html"
-            }
-          ]
+          "media": [],
+          "links": []
         }
       ]
     },
@@ -504,12 +468,7 @@
             "Early-warning alerts routed to your SIEM"
           ],
           "media": [],
-          "links": [
-            {
-              "label": "Digital risk",
-              "href": "../digital-risk.html"
-            }
-          ]
+          "links": []
         }
       ]
     },
@@ -671,13 +630,7 @@
             "Data Localization: region pinning and residency reports",
             "AI Model Inspection: safety, bias, and hallucination monitoring"
           ],
-          "media": [
-            {
-              "type": "image",
-              "src": "../academy/screenshots/integration-hub.png",
-              "caption": "Integration Hub: SIEM, ticketing, notifications, and storage exports feeding the Fabric"
-            }
-          ],
+          "media": [],
           "links": [
             {
               "label": "Platform overview",
