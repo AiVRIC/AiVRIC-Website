@@ -78,6 +78,14 @@ exclude:
   - testimonial.html
   - career.html
   - icon-cheatsheet.html
+  - new-home.html
+  - blog-portal-2.html
+  - defense-suite.html
+  - digital-risk.html
+  - fabric-intelligence-center.html
+  - security-monitoring.html
+  - canceled.html
+  - academy/
   # Jekyll 3 replaces its default list when exclude is set, so restate the defaults
   - node_modules
   - vendor
