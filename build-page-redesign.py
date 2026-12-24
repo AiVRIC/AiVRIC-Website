@@ -4,6 +4,7 @@ AiVRIC Website - Page Redesign Pass
 Rebuilds 9 marketing pages + upgrades 25 UserGuide stub pages + darkens guide header CSS.
 """
 
+import sys; sys.exit("Retired: this script writes the pre-2026 page design and links to retired pages. Do not run it; edit the live pages directly.")
 import re
 from pathlib import Path
 

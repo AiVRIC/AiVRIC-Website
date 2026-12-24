@@ -9,6 +9,7 @@ AiVRIC Website – Navigation Refactor
 - Inserts CloudSignals+RiskOps mega-menu between Platform and Portfolio
 """
 
+import sys; sys.exit("Retired: this script writes the pre-2026 page design and links to retired pages. Do not run it; edit the live pages directly.")
 import os, re, sys
 from pathlib import Path
 

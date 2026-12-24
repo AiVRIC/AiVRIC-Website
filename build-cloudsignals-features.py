@@ -4,6 +4,7 @@ Build CloudSignals feature product pages.
 Fixes the csfp- / csp- class mismatch and redesigns all 7 feature pages
 with a consistent, dark-system layout using the csp-* design system.
 """
+import sys; sys.exit("Retired: this script writes the pre-2026 page design and links to retired pages. Do not run it; edit the live pages directly.")
 from pathlib import Path
 
 SITE = Path(r"C:\Projects\AiVRIC-Website")
