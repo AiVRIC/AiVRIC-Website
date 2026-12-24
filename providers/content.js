@@ -6,8 +6,8 @@ window.CVH_CONTENT = {
     { t: 'Nothing hides.',
       d: 'Track monitored threat intelligence and actively exploited issues against the workspace, then triage what deserves attention.',
       clip: 'threats', img: 'screen-threats.jpg', cap: 'Client Vision · Threat Landscape' },
-    { t: 'Walk into the board meeting with the same numbers.',
-      d: 'From the risk landscape to the remediation roadmap, every page of the report comes from the same place the work does — so the numbers never change between rooms.',
+    { t: 'Walk into the board with the figures you froze.',
+      d: 'From the risk landscape to the remediation roadmap, every page of the report comes from the same place the work does. Freeze a report and print the same figures again later.',
       clip: 'roar', img: 'screen-roar.jpg', cap: 'Client Vision · ROAR report' },
     { t: 'Every gap has a name on it.',
       d: 'And a clock running. Nothing sits in a spreadsheet waiting for someone to remember it.',
@@ -43,13 +43,13 @@ window.CVH_CONTENT = {
       { t: '1. A partner call.', d: 'Bring two or three clients. We’ll show you Client Vision running their programs side by side, and walk you through buying direct or joining the Service Delivery Partner Program.', img: 'partner/partner-1.jpg' },
       { t: '2. Your brand goes on.', d: 'Your logo, name and colors, set up with you at onboarding, plus your domain and your sign-in page. A dedicated onboarding session, a sandbox for client demos, and your partner portal.', img: 'partner/partner-2.jpg' },
       { t: '3. Your first clients, in their own workspaces.', d: 'Each client sealed in its own workspace on your console. Connect a client’s cloud with read-only connectors and their first posture lands the same week.', img: 'partner/partner-3.jpg' },
-      { t: '4. Your first business review.', d: 'A frozen, print-ready board report with your name on the cover, and a trust page to share when it counts.', img: 'partner/partner-4.jpg' }
+      { t: '4. Your first business review.', d: 'A board report you can freeze and print, with your name on the cover, and a trust page to share when it counts.', img: 'partner/partner-4.jpg' }
     ]
   },
   ACC_MOM: {
     items: [
       { t: 'A client’s customer sends a questionnaire.', d: 'Answered from what is already mapped in that client’s workspace, and shared from a trust page under your name.', img: 'moments/moment-1.jpg' },
-      { t: 'The board wants a report, not a spreadsheet.', d: 'A frozen ROAR snapshot, prepared by you: posture, findings, risks and the roadmap, ready to print.', img: 'moments/moment-2.jpg' },
+      { t: 'The board wants a report, not a spreadsheet.', d: 'A ROAR snapshot you freeze, prepared by you: posture, findings, risks and the roadmap, ready to print.', img: 'moments/moment-2.jpg' },
       { t: 'Something goes wrong at 2 a.m. at one client.', d: 'The incident is declared in one click, the call-tree is in place, and every step records itself on the timeline.', img: 'moments/moment-3.jpg' }
     ]
   }
