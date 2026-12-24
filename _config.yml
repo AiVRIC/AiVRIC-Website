@@ -26,7 +26,7 @@ exclude:
   # Unbuilt app source and capture tooling
   - aivric-solution-configurator
   - academy/capture
-  - experience/tools
+  - experience/
   # Retired pages and old site copies: kept in the repository, no longer published
   - offense-suite.html
   - red-teaming.html
