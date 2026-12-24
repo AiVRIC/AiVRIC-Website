@@ -40,6 +40,12 @@ exclude:
   - cloudsignals-private-equity.html
   - pricing-2.html
   - aivric-vision-enterprise.html
+  - AiVRIC-UserGuide/getting-started.html
+  - AiVRIC-UserGuide/platform-overview.html
+  - AiVRIC-UserGuide/cloudsignals-riskops.html
+  - AiVRIC-UserGuide/connectors.html
+  - AiVRIC-UserGuide/integrations.html
+  - AiVRIC-UserGuide/cloudsignals_release_notes_May2026.1.html
   - demo-access.html
   - checkout.html
   - cart.html
