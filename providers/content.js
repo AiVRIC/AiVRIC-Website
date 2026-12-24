@@ -12,8 +12,8 @@ window.CVH_CONTENT = {
     { t: 'Every gap has a name on it.',
       d: 'And a clock running. Nothing sits in a spreadsheet waiting for someone to remember it.',
       clip: 'poam', img: 'screen-poam.jpg', cap: 'Client Vision · Plan of Action & Milestones' },
-    { t: 'Answer any framework in minutes.',
-      d: 'ISO 42001, ISO 27001, NIST — whatever your biggest customer asks for next. The work is already mapped to all of them.',
+    { t: 'Answer the framework your customer asks about.',
+      d: 'SOC 2, ISO 27001, NIST 800-53: the control baseline carries the mappings, so the same work answers each one.',
       clip: 'groc', img: 'screen-groc.jpg', cap: 'Client Vision · GROC, compliance snapshot' },
     { t: 'Decisions you can defend later.',
       d: 'Leadership sets how much risk is acceptable. Anything above that line has to be justified in writing — and it stays on the record.',
@@ -42,7 +42,7 @@ window.CVH_CONTENT = {
     items: [
       { t: '1. A partner call.', d: 'Bring two or three clients. We’ll show you Client Vision running their programs side by side, and walk you through buying direct or joining the Service Delivery Partner Program.', img: 'partner/partner-1.jpg' },
       { t: '2. Your brand goes on.', d: 'Your logo, name and colors, set up with you at onboarding, plus your domain and your sign-in page. A dedicated onboarding session, a sandbox for client demos, and your partner portal.', img: 'partner/partner-2.jpg' },
-      { t: '3. Your first clients, in their own workspaces.', d: 'Each client sealed in its own workspace on your console. Connect a client’s cloud with read-only connectors and their first posture lands the same week.', img: 'partner/partner-3.jpg' },
+      { t: '3. Your first clients, in their own workspaces.', d: 'Each client sealed in its own workspace on your console. Connect a client’s cloud with read-only connectors and their first posture arrives with the first sync.', img: 'partner/partner-3.jpg' },
       { t: '4. Your first business review.', d: 'A board report you can freeze and print, with your name on the cover, and a trust page to share when it counts.', img: 'partner/partner-4.jpg' }
     ]
   },
