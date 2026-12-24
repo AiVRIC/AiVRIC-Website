@@ -88,7 +88,19 @@ exclude:
   - fabric-intelligence-center.html
   - security-monitoring.html
   - canceled.html
-  - academy/
+  - academy/academy.css
+  - academy/asset-governance.html
+  - academy/cloud-security.html
+  - academy/crpm-program-guide.html
+  - academy/governance.html
+  - academy/index.html
+  - academy/information-assurance.html
+  - academy/provider-admin.html
+  - academy/provider-onboarding.html
+  - academy/riskops-getting-started.html
+  - academy/secure-engineering.html
+  - academy/vulnerability-management.html
+  - academy/web-security.html
   # Jekyll 3 replaces its default list when exclude is set, so restate the defaults
   - node_modules
   - vendor
