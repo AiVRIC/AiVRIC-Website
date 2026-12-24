@@ -43,6 +43,41 @@ exclude:
   - cart.html
   - shop.html
   - shop-details.html
+  - about-element-1.html
+  - about-element-2.html
+  - about-element-3.html
+  - feature-element-1.html
+  - feature-element-2.html
+  - feature-element-3.html
+  - feature-element-4.html
+  - news-element-1.html
+  - news-element-2.html
+  - news-element-3.html
+  - news-element-4.html
+  - project-element-1.html
+  - project-element-2.html
+  - project-element-3.html
+  - project-element-4.html
+  - service-element-1.html
+  - service-element-2.html
+  - service-element-3.html
+  - service-element-4.html
+  - working-element-1.html
+  - working-element-2.html
+  - working-element-3.html
+  - working-element-4.html
+  - clients-element.html
+  - index-onepage.html
+  - index-rtl.html
+  - portfolio.html
+  - portfolio-2.html
+  - portfolio-details.html
+  - services-2.html
+  - service-details-6.html
+  - blog-2.html
+  - testimonial.html
+  - career.html
+  - icon-cheatsheet.html
   # Jekyll 3 replaces its default list when exclude is set, so restate the defaults
   - node_modules
   - vendor
