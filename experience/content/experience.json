@@ -263,10 +263,6 @@
           ],
           "links": [
             {
-              "label": "Defense suite",
-              "href": "../defense-suite.html"
-            },
-            {
               "label": "Join the beta",
               "href": "../pricing.html",
               "primary": true
@@ -384,12 +380,7 @@
             "Custom intelligence views"
           ],
           "media": [],
-          "links": [
-            {
-              "label": "Fabric Intelligence Center",
-              "href": "../fabric-intelligence-center.html"
-            }
-          ]
+          "links": []
         }
       ]
     },
@@ -477,12 +468,7 @@
             "Early-warning alerts routed to your SIEM"
           ],
           "media": [],
-          "links": [
-            {
-              "label": "Digital risk",
-              "href": "../digital-risk.html"
-            }
-          ]
+          "links": []
         }
       ]
     },

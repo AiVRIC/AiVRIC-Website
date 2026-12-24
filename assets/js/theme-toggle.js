@@ -12,7 +12,7 @@
   }
 
   function updateLogos(mode){
-    var darkLogo = '/aivric-enterprise/assets/images/logo/Aivric-logo-footer-1.avif';
+    var darkLogo = '/assets/images/logo/Aivric-logo-footer-1.avif';
     var logos = document.querySelectorAll('header.main-header .logo img, .sticky-header .logo img, .nav-logo img');
     logos.forEach(function(img){
       if (!img.dataset.logoLight) {
