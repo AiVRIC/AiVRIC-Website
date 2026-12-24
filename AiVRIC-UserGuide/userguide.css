@@ -1176,6 +1176,19 @@ a.tag:hover {
   .policy-card { padding: 16px 16px 14px !important; }
 }
 
+/* Header on narrow screens: the search box may shrink, and below 600px it takes its own row, so the header
+   never makes a page wider than the screen. */
+@media (max-width:900px) {
+  .guide-header .bar { grid-template-columns: auto minmax(0,1fr) auto !important; }
+  .guide-search { min-width: 0; }
+  .guide-search input { min-width: 0; width: 100%; }
+}
+@media (max-width:600px) {
+  .guide-header .bar { grid-template-columns: minmax(0,1fr) auto !important; row-gap: 10px; }
+  .guide-search { grid-column: 1 / -1; grid-row: 2; max-width: none; }
+  .guide-search .ug-kbd { display: none; }
+}
+
 
 /* ══════════════════════════════════════════════════════════════════════
    Screenshot figures, motion clips, and lightbox — UserGuide
