@@ -38,6 +38,7 @@ exclude:
   - aivric-new
   - cloudsignals-msp.html
   - cloudsignals-private-equity.html
+  - pricing-2.html
   # Jekyll 3 replaces its default list when exclude is set, so restate the defaults
   - node_modules
   - vendor
