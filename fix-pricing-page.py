@@ -4,6 +4,7 @@ Fix cloudsignals-pricing.html:
   1. Remove duplicate HTML (entire page was appended twice)
   2. Replace old bootstrap footer with the global footer
 """
+import sys; sys.exit("Retired: this script writes the pre-2026 page design and links to retired pages. Do not run it; edit the live pages directly.")
 from pathlib import Path
 
 SITE = Path(r"C:\Projects\AiVRIC-Website")

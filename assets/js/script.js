@@ -114,7 +114,7 @@
 					});
 				});
 				csHtml += '<li class="msn-ctas">'
-					+ '<a href="cloudsignals-pricing.html" class="msn-btn-primary">Compare plans &amp; pricing</a>'
+					+ '<a href="pricing.html" class="msn-btn-primary">Compare plans &amp; pricing</a>'
 					+ '<a href="request-demo.html" class="msn-btn-ghost">Request a demo</a>'
 					+ '</li></ul>';
 				$cs.html(csHtml);

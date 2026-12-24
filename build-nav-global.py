@@ -8,6 +8,7 @@ AiVRIC Website – Global Nav Unification & Active Indicator
 5. Append active-indicator JS to script.js
 """
 
+import sys; sys.exit("Retired: this script writes the pre-2026 page design and links to retired pages. Do not run it; edit the live pages directly.")
 import re
 from pathlib import Path
 
