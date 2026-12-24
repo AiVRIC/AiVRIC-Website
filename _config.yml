@@ -39,6 +39,10 @@ exclude:
   - cloudsignals-msp.html
   - cloudsignals-private-equity.html
   - pricing-2.html
+  - checkout.html
+  - cart.html
+  - shop.html
+  - shop-details.html
   # Jekyll 3 replaces its default list when exclude is set, so restate the defaults
   - node_modules
   - vendor
