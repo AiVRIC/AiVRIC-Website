@@ -100,10 +100,10 @@
         }
     }
 
+    // Free starts on Enterprise Vision Free, like every other Start free button on the site.
     function startFreePlan(button) {
-        const packageId = button.getAttribute('data-package-id') || 'pkg-cloudsignals-free';
-        const url = new URL('/sign-up', CONFIG.defenseAppUrl);
-        url.searchParams.set('plan', packageId);
+        const url = new URL('/sign-up', 'https://vision.aivric.com');
+        url.searchParams.set('plan', 'enterprise-vision-free');
         url.searchParams.set('source', 'aivric_website');
         window.location.href = url.toString();
     }
