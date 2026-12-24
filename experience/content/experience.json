@@ -3,7 +3,7 @@
     "master": "media/scene/master.jpg",
     "width": 2560,
     "height": 1440,
-    "credit": "Scene renders generated with gpt-image-2 from tools/render-prompts. Product screenshots are shared with the main site (../academy/screenshots and ../assets). Coordinates below are normalized 0-1 against the master image; stream paths are in master pixels."
+    "credit": "Scene renders generated with gpt-image-2 from tools/render-prompts. Product screenshots are shared with the main site (../assets). Coordinates below are normalized 0-1 against the master image; stream paths are in master pixels."
   },
   "streams": [
     {
