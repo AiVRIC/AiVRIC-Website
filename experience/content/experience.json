@@ -3,7 +3,7 @@
     "master": "media/scene/master.jpg",
     "width": 2560,
     "height": 1440,
-    "credit": "Scene renders generated with gpt-image-2 from tools/render-prompts. Product screenshots are shared with the main site (../academy/screenshots and ../assets). Coordinates below are normalized 0-1 against the master image; stream paths are in master pixels."
+    "credit": "Scene renders generated with gpt-image-2 from tools/render-prompts. Product screenshots are shared with the main site (../assets). Coordinates below are normalized 0-1 against the master image; stream paths are in master pixels."
   },
   "streams": [
     {
@@ -136,11 +136,6 @@
               "type": "image",
               "src": "media/cloudsignals/third-party-register.png",
               "caption": "Third-party risk register"
-            },
-            {
-              "type": "video",
-              "src": "../academy/screenshots/clip-findings-triage.webm",
-              "caption": "Findings triage"
             },
             {
               "type": "image",
@@ -367,18 +362,7 @@
             "Multi-region data residency with retention, export, and purge policies",
             "SSO, SCIM provisioning, and granular RBAC"
           ],
-          "media": [
-            {
-              "type": "image",
-              "src": "../academy/screenshots/provider-clients-list.png",
-              "caption": "Multi-tenant client list"
-            },
-            {
-              "type": "image",
-              "src": "../academy/screenshots/provider-branding-config.png",
-              "caption": "White-label branding"
-            }
-          ],
+          "media": [],
           "links": [
             {
               "label": "Vision Enterprise",
@@ -399,18 +383,7 @@
             "Launch investigations and remediation from a prompt",
             "Custom intelligence views"
           ],
-          "media": [
-            {
-              "type": "image",
-              "src": "../academy/screenshots/integration-hub.png",
-              "caption": "Integration hub feeding the Fabric"
-            },
-            {
-              "type": "image",
-              "src": "../academy/screenshots/vision-config-page.png",
-              "caption": "AI provider configuration for the Fabric"
-            }
-          ],
+          "media": [],
           "links": [
             {
               "label": "Fabric Intelligence Center",
@@ -671,13 +644,7 @@
             "Data Localization: region pinning and residency reports",
             "AI Model Inspection: safety, bias, and hallucination monitoring"
           ],
-          "media": [
-            {
-              "type": "image",
-              "src": "../academy/screenshots/integration-hub.png",
-              "caption": "Integration Hub: SIEM, ticketing, notifications, and storage exports feeding the Fabric"
-            }
-          ],
+          "media": [],
           "links": [
             {
               "label": "Platform overview",
