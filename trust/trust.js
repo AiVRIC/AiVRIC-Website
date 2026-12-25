@@ -12,7 +12,7 @@
   /* ---- the six disciplines --------------------------------------------------------------------------------- */
   var DISC = [
     { k: 'Identity & Access', l1: 'Identity', l2: '& Access', d: 'Strong authentication, least privilege, and lifecycle control for privileged and standard access.',
-      t: ['Role-based access control and separation of duties', 'SSO / SAML, with optional SCIM provisioning on enterprise plans'],
+      t: ['Role-based access control and separation of duties', 'SSO / SAML on enterprise plans'],
       docs: [['access-control.html', 'Access Control']] },
     { k: 'Data Protection', l1: 'Data', l2: 'Protection', d: 'Control of customer data is built into the architecture, down to the database.',
       t: ['Encryption in transit (TLS), and at rest where applicable', 'Row-level security: each workspace sees only its own data, with no access by default', 'Read-only cloud connectors with scoped access'],
