@@ -142,17 +142,36 @@
                 <h2>Current subprocessors</h2>
               </div>
               <p class="mb_20">
-                AiVRIC limits subprocessors. Ask us for the current list. Customer data processed by subprocessors is governed by the Data Processing Addendum and the controls outlined in the Trust Center.
+                These companies process data for us when we provide the hosted AiVRIC service. Which ones apply depends on the apps and options you use.
               </p>
-              <ul class="list-style-one mb_25">
-                <li>Hosting/Infrastructure: leading cloud provider(s) for compute, storage, and managed databases.</li>
-                <li>Monitoring/Logging: observability platforms used for telemetry and alerting.</li>
-                <li>Support/CRM: tools used for ticketing and customer communication (limited to metadata).</li>
-                <li>Product analytics (where enabled): privacy-safe analytics to improve product experience.</li>
-              </ul>
-              <p>
-                No subprocessors process customer scan data for BYO-AI traffic by default. For the latest, detailed list (with locations, services, and data types), request the current register via Trust Intake or your account team.
+              <div class="table-responsive mb_25">
+                <table class="table">
+                  <thead><tr><th scope="col">Company</th><th scope="col">What it does for us</th><th scope="col">Data involved</th><th scope="col">Region</th></tr></thead>
+                  <tbody>
+                    <tr><td>Google Cloud</td><td>Hosting, storage, and databases</td><td>Workspace data, operational data, platform telemetry</td><td>US</td></tr>
+                    <tr><td>Anthropic</td><td>AI explanations and drafts in the Vision apps, when a workspace uses AiVRIC's key</td><td>The record being explained and the generated output</td><td>Per the provider's terms</td></tr>
+                    <tr><td>Microsoft (Entra ID, Outlook)</td><td>Customer communications and support</td><td>Contact information, support materials</td><td>US / Global</td></tr>
+                  </tbody>
+                </table>
+              </div>
+              <p class="mb_25">
+                If your workspace connects its own AI account, that provider handles those requests under your agreement with it.
               </p>
+              <h3 class="mb_20">Other services we use</h3>
+              <div class="table-responsive mb_25">
+                <table class="table">
+                  <thead><tr><th scope="col">Company</th><th scope="col">What it does for us</th></tr></thead>
+                  <tbody>
+                    <tr><td>GitHub</td><td>Stores our source code and runs our builds</td></tr>
+                    <tr><td>Cloudflare</td><td>Delivers the aivric.com website</td></tr>
+                    <tr><td>Google Analytics (optional)</td><td>Usage statistics for the aivric.com website</td></tr>
+                  </tbody>
+                </table>
+              </div>
+              <p class="mb_20">
+                This list covers our main providers and is being updated. Ask us for the current list at <a href="mailto:info@aivric.com">info@aivric.com</a>.
+              </p>
+              <p>Last updated December 27, 2026.</p>
             </div>
           </div>
         </div>
