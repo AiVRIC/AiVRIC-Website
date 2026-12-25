@@ -143,21 +143,31 @@
           <div id="subprocessors" style="margin-top:56px; scroll-margin-top:100px" data-reveal>
             <div class="sx-flow-top" style="margin-bottom:18px">
               <h3 class="sx-h3">Subprocessors</h3>
-              <span class="sx-small">Rows that apply to the option you picked are lit. Last updated November 10, 2026.</span>
+              <span class="sx-small">Rows that apply to the option you picked are lit. Last updated December 2026.</span>
             </div>
             <div class="sx-table-wrap">
               <table class="sx-table" id="sx-subs">
-                <thead><tr><th scope="col">Service</th><th scope="col">Vendor</th><th scope="col">Purpose</th><th scope="col">Data</th><th scope="col">Region</th></tr></thead>
+                <thead><tr><th scope="col">Company</th><th scope="col">What it does for us</th><th scope="col">Data involved</th><th scope="col">Region</th></tr></thead>
                 <tbody>
-                  <tr data-models="hosted dedicated cv"><td>Cloud hosting and databases</td><td>Google Cloud</td><td>Compute, storage and databases for the hosted service</td><td>Workspace data; operational data; platform telemetry</td><td>US</td></tr>
-                  <tr data-models="hosted dedicated cv"><td>AI model provider</td><td>Anthropic</td><td>AI explanations and drafts, when a workspace uses AiVRIC's key</td><td>The record being explained; the generated output</td><td>Per the provider's terms</td></tr>
-                  <tr data-models="hosted dedicated cv"><td>Email and support</td><td>Microsoft Entra ID, Outlook</td><td>Customer communications and ticketing</td><td>Contact info; support artifacts</td><td>US / Global</td></tr>
-                  <tr data-models="hosted dedicated cv"><td>Source code hosting</td><td>GitHub</td><td>Version control and CI workflows</td><td>Source code; build metadata</td><td>US / Global</td></tr>
-                  <tr data-models="hosted dedicated cv"><td>Website analytics (optional)</td><td>Google Analytics</td><td>aivric.com usage insights</td><td>Web analytics metadata</td><td>Varies</td></tr>
+                <tr data-models="hosted dedicated cv"><td>Google Cloud</td><td>Hosting, storage, and databases</td><td>Workspace data, operational data, platform telemetry</td><td>US</td></tr>
+                <tr data-models="hosted dedicated cv"><td>Anthropic</td><td>AI explanations and drafts in the Vision apps, when a workspace uses AiVRIC's key</td><td>The record being explained and the generated output</td><td>Per the provider's terms</td></tr>
+                <tr data-models="hosted dedicated cv"><td>Microsoft (Entra ID, Outlook)</td><td>Customer communications and support</td><td>Contact information, support materials</td><td>US / Global</td></tr>
                 </tbody>
               </table>
             </div>
-            <p class="sx-small" style="margin-top:12px">When a workspace uses its own Anthropic key, Anthropic processes that workspace's AI requests under the workspace's own terms. Ask us for the current list. Subprocessor list: <a class="sx-link" href="../subprocessor-list.html">Subprocessor List →</a></p>
+            <p class="sx-small" style="margin-top:12px">If your workspace connects its own AI account, that provider handles those requests under your agreement with it.</p>
+            <h4 class="sx-h3" style="margin:28px 0 14px">Other services we use</h4>
+            <div class="sx-table-wrap">
+              <table class="sx-table" style="min-width:0">
+                <thead><tr><th scope="col">Company</th><th scope="col">What it does for us</th></tr></thead>
+                <tbody>
+                <tr><td>GitHub</td><td>Stores our source code and runs our builds</td></tr>
+                <tr><td>Cloudflare</td><td>Delivers the aivric.com website</td></tr>
+                <tr><td>Google Analytics (optional)</td><td>Usage statistics for the aivric.com website</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="sx-small" style="margin-top:12px">This list covers our main providers and is being updated. Ask us for the current list. <a class="sx-link" href="../subprocessor-list.html">Subprocessor List →</a></p>
           </div>
         </div>
       </section>
