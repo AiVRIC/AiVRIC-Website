@@ -568,6 +568,7 @@
     color:var(--fp-text);margin:0 0 8px;}
   .fpp-section-sub{font-size:14.5px;color:var(--fp-muted);line-height:1.7;max-width:72ch;margin:0 0 24px;}
   .fpp-cap-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;}
+.fpp-cap-grid > .fpp-cap:last-child:nth-child(odd){grid-column:1 / -1;}
   @media(max-width:768px){.fpp-cap-grid{grid-template-columns:1fr;}}
   .fpp-cap{border-radius:16px;background:var(--fp-surf);border:1px solid var(--fp-line);padding:20px;}
   .fpp-cap-icon{width:40px;height:40px;border-radius:11px;background:rgba(0,209,255,0.1);
@@ -631,11 +632,6 @@
           <div class="fpp-cap-icon"><i class="fas fa-plug"></i></div>
           <h4>ITSM Integration</h4>
           <p>Send CloudSignals findings to Jira as issues. Other ticketing connectors are planned.</p>
-        </div>
-        <div class="fpp-cap">
-          <div class="fpp-cap-icon"><i class="fas fa-bell"></i></div>
-          <h4>SLA Alerting</h4>
-          <p>Define remediation SLAs by severity. Receive alerts when issues are approaching or breaching their target closure date.</p>
         </div>
       </div>
     </div>
