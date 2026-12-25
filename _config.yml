@@ -44,6 +44,8 @@ exclude:
   - "assets/artifacts/Splunk-&-Sentinel-integration-guide.pdf"
   - "assets/artifacts/Jira-&-ServiceNow-ticket-workflows.pdf"
   - assets/artifacts/Slack-Teams-notifications.pdf
+  - "assets/artifacts/API-authentication-&-rate-limits.pdf"
+  - "assets/artifacts/Sample-scripts-&-automation-recipes.pdf"
   - AiVRIC-UserGuide/getting-started.html
   - AiVRIC-UserGuide/platform-overview.html
   - AiVRIC-UserGuide/cloudsignals-riskops.html
