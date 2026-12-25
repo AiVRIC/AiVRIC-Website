@@ -12,7 +12,7 @@
   /* ---- the six disciplines --------------------------------------------------------------------------------- */
   var DISC = [
     { k: 'Identity & Access', l1: 'Identity', l2: '& Access', d: 'Strong authentication, least privilege, and lifecycle control for privileged and standard access.',
-      t: ['Role-based access control and separation of duties', 'SSO / SAML, with optional SCIM provisioning on enterprise plans', 'MFA enforced for privileged access'],
+      t: ['Role-based access control and separation of duties', 'SSO / SAML, with optional SCIM provisioning on enterprise plans'],
       docs: [['access-control.html', 'Access Control']] },
     { k: 'Data Protection', l1: 'Data', l2: 'Protection', d: 'Control of customer data is built into the architecture, down to the database.',
       t: ['Encryption in transit (TLS), and at rest where applicable', 'Row-level security: each workspace sees only its own data, with no access by default', 'Read-only cloud connectors with scoped access'],
@@ -91,7 +91,7 @@
       sub: { engine: 'The hosted service', data: 'Isolated by row-level security' },
       facts: [['Where it lives', 'On Google Cloud in the US. Your workspace sits in the platform\u2019s database, separated from every other workspace by row-level security, with no access by default.'],
         ['Who can touch it', 'Named users in your workspace, through single sign-on with MFA at your identity provider. Every change lands on an append-only, hash-chained audit trail.'],
-        ['Your AI', 'AI features run on Anthropic, through AiVRIC\u2019s key or your workspace\u2019s own. Prompts aren\u2019t stored, and a person approves every draft.']]
+        ['Your AI', 'AI features in the Vision apps run on Anthropic, through AiVRIC\u2019s key or your workspace\u2019s own. CloudSignals chat runs on the AI provider you connect. Prompts aren\u2019t stored, and a person approves every draft.']]
     },
     dedicated: {
       zones: { you: 'Your environment', aivric: 'AiVRIC · Google Cloud, US', hot: 'aivric' },
