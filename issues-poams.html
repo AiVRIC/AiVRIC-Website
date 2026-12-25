@@ -576,7 +576,8 @@
   .fpp-cap h4{font-size:15px;font-weight:700;color:var(--fp-text);margin:0 0 6px;}
   .fpp-cap p{font-size:13.5px;color:var(--fp-muted);line-height:1.65;margin:0;}
   .fpp-outcome-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:0;}
-  @media(max-width:768px){.fpp-outcome-grid{grid-template-columns:1fr;}}
+  .fpp-outcome-grid.fpp-two{grid-template-columns:repeat(2,1fr);}
+  @media(max-width:768px){.fpp-outcome-grid,.fpp-outcome-grid.fpp-two{grid-template-columns:1fr;}}
   .fpp-outcome{border-radius:14px;background:var(--fp-surf);border:1px solid var(--fp-line);
     padding:18px;text-align:center;}
   .fpp-outcome-num{font-family:Jost,Inter,sans-serif;font-size:32px;font-weight:800;
@@ -629,7 +630,7 @@
         <div class="fpp-cap">
           <div class="fpp-cap-icon"><i class="fas fa-plug"></i></div>
           <h4>ITSM Integration</h4>
-          <p>Bidirectional sync with Jira and ServiceNow. Issues opened in CloudSignals become tickets in your ITSM; status flows back automatically.</p>
+          <p>Send CloudSignals findings to Jira as issues. Other ticketing connectors are planned.</p>
         </div>
         <div class="fpp-cap">
           <div class="fpp-cap-icon"><i class="fas fa-bell"></i></div>
@@ -643,15 +644,11 @@
   <section class="fpp-section">
     <div class="auto-container">
       <span class="fpp-eyebrow">Outcomes</span>
-      <h2 class="fpp-section-title">What teams report after deployment</h2>
-      <div class="fpp-outcome-grid">
+      <h2 class="fpp-section-title">What you get</h2>
+      <div class="fpp-outcome-grid fpp-two">
         <div class="fpp-outcome">
-          <span class="fpp-outcome-num">60%</span>
-          <p>Reduction in average remediation cycle time vs. spreadsheet-based tracking</p>
-        </div>
-        <div class="fpp-outcome">
-          <span class="fpp-outcome-num">100%</span>
-          <p>Audit trail coverage — every issue state change logged with user and timestamp</p>
+          <span class="fpp-outcome-num">Logged</span>
+          <p>Issue changes are recorded in the audit log, with user and time.</p>
         </div>
         <div class="fpp-outcome">
           <span class="fpp-outcome-num">On-demand</span>
