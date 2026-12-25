@@ -91,7 +91,7 @@
       sub: { engine: 'The hosted service', data: 'Isolated by row-level security' },
       facts: [['Where it lives', 'On Google Cloud in the US. Your workspace sits in the platform\u2019s database, separated from every other workspace by row-level security, with no access by default.'],
         ['Who can touch it', 'Named users in your workspace, through single sign-on with MFA at your identity provider. Every change lands on an append-only, hash-chained audit trail.'],
-        ['Your AI', 'AI features in the Vision apps run on Anthropic, through AiVRIC\u2019s key or your workspace\u2019s own. CloudSignals chat runs on the AI provider you connect. Prompts aren\u2019t stored, and a person approves every draft.']]
+        ['Your AI', 'AI features in the Vision apps run on Anthropic, through AiVRIC\u2019s key or your workspace\u2019s own. Prompts aren\u2019t stored, and a person approves every draft. CloudSignals chat runs on the AI provider you connect.']]
     },
     dedicated: {
       zones: { you: 'Your environment', aivric: 'AiVRIC · Google Cloud, US', hot: 'aivric' },
