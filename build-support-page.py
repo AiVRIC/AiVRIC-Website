@@ -738,9 +738,9 @@ CONTENT = """
               <label for="su-plan">Plan / Service</label>
               <select id="su-plan" name="plan">
                 <option value="">Select your plan</option>
-                <option value="defense-starter">AiVRIC Defense &mdash; Starter</option>
-                <option value="defense-professional">AiVRIC Defense &mdash; Professional</option>
-                <option value="defense-enterprise">AiVRIC Defense &mdash; Enterprise</option>
+                <option value="defense-starter">CloudSignals &mdash; Starter</option>
+                <option value="defense-professional">CloudSignals &mdash; Professional</option>
+                <option value="defense-enterprise">CloudSignals &mdash; Enterprise</option>
                 <option value="aivric-plus">AiVRIC+ Services Platform</option>
                 <option value="managed-grc">Managed GRC Services</option>
                 <option value="other">Other / Evaluating</option>

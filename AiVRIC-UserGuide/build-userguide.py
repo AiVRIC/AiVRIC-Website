@@ -25,7 +25,6 @@ PAGE_INDEX = [
     ("AI Governance",                "ai-governance.html"),
     ("Compliance Overview",          "compliance.html"),
     ("FAQ & Support",                "faq.html"),
-    ("Insider Early Access",         "insider-early-access.html"),
     ("Cloud Security",               "cloud-security.html"),
     ("Network Security",             "network-security.html"),
     ("Endpoint Security",            "endpoint-security.html"),
@@ -98,7 +97,6 @@ HEADER_HTML = """  <header class="guide-header">
         <a href="../index.html">AiVRIC.com</a>
         <a href="../trust.html">Trust Center</a>
         <a href="../support.html">Support</a>
-        <a href="insider-early-access.html" class="ug-cta">Insider Access</a>
       </div>
       <div class="guide-search">
         <i class="fas fa-search" aria-hidden="true"></i>
@@ -173,10 +171,6 @@ def sidebar_html(active_file: str) -> str:
 {link("Project Management", "project-resource-management.html")}
 {link("Tech Dev & Acquisition", "technology-development-acquisition.html")}
 {link("Privacy & Governance", "security-privacy-governance.html")}
-      </div>
-      <div class="nav-section">
-        <p class="nav-label">More</p>
-{link("Insider Early Access", "insider-early-access.html")}
       </div>
     </aside>"""
 
@@ -808,9 +802,9 @@ FAQ_CONTENT = """      <span class="badge">Support</span>
             <div><label for="support-plan">Plan</label>
               <select id="support-plan" name="plan">
                 <option value="">Select your plan</option>
-                <option value="defense-starter">AiVRIC Defense — Starter</option>
-                <option value="defense-professional">AiVRIC Defense — Professional</option>
-                <option value="defense-enterprise">AiVRIC Defense — Enterprise</option>
+                <option value="defense-starter">CloudSignals — Starter</option>
+                <option value="defense-professional">CloudSignals — Professional</option>
+                <option value="defense-enterprise">CloudSignals — Enterprise</option>
                 <option value="aivric-plus">AiVRIC+ Services Platform</option>
                 <option value="managed-grc">Managed GRC Services</option>
                 <option value="other">Other / Evaluating</option>
