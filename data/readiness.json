@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-10",
+  "updated": "2026-12-25",
   "capabilities": [
     {
       "key": "client-vision",
@@ -29,7 +29,7 @@
     {
       "key": "aire",
       "name": "AIRE Agentic Mesh",
-      "label": "Available now"
+      "label": "Early access, on AWS"
     }
   ]
 }

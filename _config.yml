@@ -58,6 +58,7 @@ exclude:
   - AiVRIC-UserGuide/connectors.html
   - AiVRIC-UserGuide/integrations.html
   - AiVRIC-UserGuide/cloudsignals_release_notes_May2026.1.html
+  - AiVRIC-UserGuide/insider-early-access.html
   - demo-access.html
   - checkout.html
   - cart.html
