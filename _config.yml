@@ -41,6 +41,14 @@ exclude:
   - pricing-2.html
   - aivric-vision-enterprise.html
   - "assets/artifacts/SAML-&-SCIM-Overview.pdf"
+  - "assets/artifacts/Splunk-&-Sentinel-integration-guide.pdf"
+  - "assets/artifacts/Jira-&-ServiceNow-ticket-workflows.pdf"
+  - assets/artifacts/Slack-Teams-notifications.pdf
+  - "assets/artifacts/API-authentication-&-rate-limits.pdf"
+  - "assets/artifacts/Sample-scripts-&-automation-recipes.pdf"
+  - assets/artifacts/Okta-SSO-configuration.pdf
+  - assets/artifacts/Entra-ID-Azure-AD-guide.pdf
+  - "assets/artifacts/Policy-&-Rule-Configuration-Guide.pdf"
   - AiVRIC-UserGuide/getting-started.html
   - AiVRIC-UserGuide/platform-overview.html
   - AiVRIC-UserGuide/cloudsignals-riskops.html

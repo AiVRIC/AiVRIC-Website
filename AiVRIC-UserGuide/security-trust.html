@@ -116,16 +116,14 @@
         </thead>
         <tbody>
           <tr><td>Configuration & findings</td><td>AiVRIC control plane (segmented per tenant)</td><td>Encrypted in transit (TLS 1.2+), encrypted at rest (AES-256), least-privilege service roles.</td></tr>
-          <tr><td>Customer data paths</td><td>Data stays in your cloud unless optional evidence capture is enabled.</td><td>Default agentless access; scope-limited roles; evidence redaction.</td></tr>
-          <tr><td>Secrets & tokens</td><td>Hashicorp Vault-backed storage with envelope encryption.</td><td>Rotation enforcement; no plaintext retrieval after creation.</td></tr>
-          <tr><td>Logs & audit</td><td>Immutable event store with retention policies per workspace.</td><td>Write-once semantics; exportable to your SIEM.</td></tr>
+          <tr><td>Customer data paths</td><td>Hosted by us on Google Cloud in the US.</td><td>Default agentless access; scope-limited roles; evidence redaction.</td></tr>
         </tbody>
       </table>
 
       <h2 id="access">Identity & access</h2>
       <div class="list-grid">
         <ul>
-          <li><strong>SSO-first:</strong> SAML/OIDC with enforced MFA.</li>
+          <li><strong>SSO-first:</strong> Single sign-on with SAML.</li>
           <li><strong>RBAC:</strong> Roles for admin, operator, auditor; workspace scoping recommended.</li>
           <li><strong>Just-in-time:</strong> Temporary elevation with expiry; captured in audit log.</li>
         </ul>
@@ -154,12 +152,11 @@
       <div class="list-grid">
         <ul>
           <li><strong>Backups:</strong> We have tested restores for some services.</li>
-          <li><strong>Availability:</strong> Multi-AZ deployment with automated failover.</li>
         </ul>
         <ul>
           <li><strong>Monitoring:</strong> Alerting on uptime, latency, and error budgets.</li>
-          <li><strong>Incident response:</strong> Severity-based runbooks; customer notifications within contractual SLAs.</li>
-          <li><strong>Responsible disclosure:</strong> Email <a href="mailto:security@aivric.com">security@aivric.com</a> for reports; PGP available on request.</li>
+          <li><strong>Incident response:</strong> Severity-based runbooks and customer notifications.</li>
+          <li><strong>Responsible disclosure:</strong> Email <a href="mailto:security@aivric.com">security@aivric.com</a> for reports.</li>
         </ul>
       </div>
     
