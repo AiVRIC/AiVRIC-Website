@@ -40,6 +40,7 @@ exclude:
   - cloudsignals-private-equity.html
   - pricing-2.html
   - aivric-vision-enterprise.html
+  - "assets/artifacts/SAML-&-SCIM-Overview.pdf"
   - AiVRIC-UserGuide/getting-started.html
   - AiVRIC-UserGuide/platform-overview.html
   - AiVRIC-UserGuide/cloudsignals-riskops.html

@@ -287,12 +287,11 @@
       <div id="backups" class="card anchor-section">
         <h2>Backups and restore coverage</h2>
         <p>
-          AiVRIC takes encrypted daily snapshots of production services, aligned with the controls described in the Trust Center. Backup jobs are monitored and restores are periodically tested to validate recovery points and recovery time objectives.
+          We have tested restores for some services.
         </p>
         <ul>
           <li>Encrypted backups with key management aligned to <a class="inline" href="AiVRIC-UserGuide/cryptographic-operations.html">Cryptographic Operations</a>.</li>
-          <li>Daily snapshots with integrity checks; retention follows the <a class="inline" href="data-retention-policy.html">Data Retention Policy</a>.</li>
-          <li>Restore testing cadence: regular drills with ticketed evidence logged for audit.</li>
+          <li>Backup retention follows the <a class="inline" href="data-retention-policy.html">Data Retention Policy</a>.</li>
         </ul>
         <p>
           For more detail on how backups intersect with access control, logging, and incident response, see the relevant policy summaries in this catalog.
@@ -335,8 +334,7 @@
         <ul>
           <li>AES-256 or better for managed storage.</li>
           <li>Logical segregation of customer data.</li>
-          <li>Key management via KMS/HSM with dual control.</li>
-          <li>Customer-managed keys supported where required.</li>
+          <li>Key management via KMS/HSM.</li>
         </ul>
         <div class="btn-row">
           <a href="AiVRIC-UserGuide/cryptographic-operations.html"><i class="fas fa-file-alt"></i>Security Standard</a>
@@ -347,9 +345,7 @@
         <h2>Access Control</h2>
         <p>Least-privilege model for workforce, platform, and connectors.</p>
         <ul>
-          <li>SSO/MFA enforced.</li>
           <li>RBAC and separation of duties for privileged actions.</li>
-          <li>Quarterly access reviews.</li>
           <li>Scoped API/connector credentials and secrets rotation.</li>
         </ul>
         <div class="btn-row">
@@ -372,7 +368,7 @@
 
       <div id="ir" class="card anchor-section">
         <h2>Incident Response Playbook</h2>
-        <p>Defined severities, on-call rotations, and customer notification triggers.</p>
+        <p>Defined severities and customer notification triggers.</p>
         <ul>
           <li>Containment/eradication runbooks with evidence preservation from logging systems.</li>
           <li>Post-incident reviews with ticketed remediation and tracked actions.</li>
@@ -461,7 +457,6 @@
       </div>
       <div class="container footer-bottom">
         <span>&copy; 2026 AiVRIC Technologies. All Rights Reserved.</span>
-        <span class="footer-pill">ISO 27001-Aligned</span>
         <span><a href="terms-of-use.html">Terms of Service</a> · <a href="privacy-policy.html">Privacy Policy</a></span>
       </div>
     </footer>
