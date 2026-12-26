@@ -49,6 +49,9 @@ exclude:
   - assets/artifacts/Okta-SSO-configuration.pdf
   - assets/artifacts/Entra-ID-Azure-AD-guide.pdf
   - "assets/artifacts/Policy-&-Rule-Configuration-Guide.pdf"
+  - assets/artifacts/Shared-responsibility-matrix.pdf
+  - "assets/artifacts/Engagement-&-cadence-guide.pdf"
+  - assets/artifacts/Sample-Quarterly-Posture-Review.pdf
   - AiVRIC-UserGuide/getting-started.html
   - AiVRIC-UserGuide/platform-overview.html
   - AiVRIC-UserGuide/cloudsignals-riskops.html
