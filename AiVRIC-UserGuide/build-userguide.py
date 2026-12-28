@@ -319,7 +319,7 @@ INDEX_HTML = f"""{head_block(
       <a class="ug-path-card" href="ai-governance.html">
         <div class="ug-path-icon purple"><i class="fas fa-brain"></i></div>
         <div class="ug-path-label">Govern AI workloads</div>
-        <div class="ug-path-desc">Approval workflows, guardrails, lifecycle controls, and policy enforcement for AI models.</div>
+        <div class="ug-path-desc">Guidance on approvals, guardrails, and lifecycle controls for AI models.</div>
         <div class="ug-path-arrow">AI Governance &rarr;</div>
       </a>
     </div>
@@ -556,7 +556,7 @@ GETTING_STARTED_CONTENT = """      <span class="badge">Onboarding</span>
           <div class="ug-step-num">4</div>
           <div class="ug-step-body">
             <h3>Apply guardrails</h3>
-            <p>Enable policy packs for compliance (SOC 2, ISO 27001) and AI safeguards (PII, secrets, jailbreaks).</p>
+            <p>Enable policy packs for compliance (SOC 2, ISO 27001) and AI security tests.</p>
             <ul>
               <li>Run dry-runs first; review impact report before enforcing.</li>
               <li>Promote to enforce mode after stakeholder sign-off.</li>
@@ -693,7 +693,7 @@ PLATFORM_OVERVIEW_CONTENT = """      <span class="badge">Documentation</span>
         </div>
         <div class="guide-card">
           <h3>AI safeguards</h3>
-          <p>Detect PII exfiltration, model hallucinations, prompt injection, unauthorized model access, and jailbreak attempts in real time.</p>
+          <p>Test for PII exfiltration, model hallucinations, prompt injection, unauthorized model access, and jailbreak attempts in real time.</p>
         </div>
         <div class="guide-card">
           <h3>Custom rules</h3>

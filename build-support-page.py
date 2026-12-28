@@ -546,7 +546,6 @@ CONTENT = """
             <li><a href="AiVRIC-UserGuide/getting-started.html#connect">Connect your first cloud account</a></li>
             <li><a href="AiVRIC-UserGuide/getting-started.html#collaborate">Invite your team &amp; set roles</a></li>
             <li><a href="AiVRIC-UserGuide/platform-overview.html">Platform architecture overview</a></li>
-            <li><a href="AiVRIC-UserGuide/getting-started.html#guardrails">Apply your first guardrails</a></li>
           </ul>
         </div>
 
@@ -577,7 +576,6 @@ CONTENT = """
           <ul class="su-topic-links">
             <li><a href="AiVRIC-UserGuide/ai-governance.html">Governance guide</a></li>
             <li><a href="AiVRIC-UserGuide/ai-autonomous-technologies.html">AI &amp; autonomous tech policy</a></li>
-            <li><a href="AiVRIC-UserGuide/platform-overview.html#guardrails">Guardrail modes (Detect, Prevent, Remediate)</a></li>
             <li><a href="AiVRIC-UserGuide/ai-governance.html#approvals">Approval workflows</a></li>
             <li><a href="AiVRIC-UserGuide/ai-governance.html#lifecycle">AI model lifecycle controls</a></li>
           </ul>

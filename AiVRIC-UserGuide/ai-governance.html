@@ -102,7 +102,7 @@
 
       <span class="badge" id="principles">Governance playbooks</span>
       <h1>AI governance</h1>
-      <p>Operationalize responsible AI with policies, approvals, and monitoring built into AiVRIC. Inspired by the transparency of the GitLab handbook and tailored to AI risk.</p>
+      <p>A guide to running responsible AI in your organization: policies, approvals, and monitoring, and where AiVRIC helps. Inspired by the transparency of the GitLab handbook and tailored to AI risk.</p>
 
       <h2>Principles</h2>
       <div class="guide-grid">
@@ -112,11 +112,11 @@
         </div>
         <div class="guide-card">
           <h3>Explainability</h3>
-          <p>Logs, prompts, and decisions are preserved to reconstruct how outcomes were produced.</p>
+          <p>Keep logs, prompts, and decisions, so you can reconstruct how an outcome was produced.</p>
         </div>
         <div class="guide-card">
           <h3>Safety</h3>
-          <p>Guardrails prevent data leakage, prompt abuse, and unsafe responses.</p>
+          <p>Testing and monitoring help your team find data leakage, prompt abuse, and unsafe responses.</p>
         </div>
       </div>
 
@@ -125,7 +125,7 @@
         <ul>
           <li><strong>Intake:</strong> New AI use cases require business justification, data classification, and risk assessment.</li>
           <li><strong>Evaluation:</strong> Run red-team tests for prompt injection, PII leakage, and bias before approval.</li>
-          <li><strong>Deployment:</strong> Enable guardrails, logging, and roll-back plans; pin model versions.</li>
+          <li><strong>Deployment:</strong> Turn on the guardrails in your AI platform, logging, and roll-back plans; pin model versions.</li>
         </ul>
         <ul>
           <li><strong>Monitoring:</strong> Track drift, safety violations, and performance against expected outcomes.</li>
@@ -148,31 +148,32 @@
         </div>
         <div class="guide-card">
           <h3>Audit trail</h3>
-          <p>AiVRIC logs who approved, when, and what changed for every guardrail and integration.</p>
+          <p>Record who approved, when, and what changed for every guardrail and integration.</p>
         </div>
       </div>
 
-      <h2 id="controls">Guardrail library</h2>
+      <h2 id="controls">Guardrails to consider</h2>
+      <p>Examples to set up in your own AI systems. AISignals tests and monitors AI systems; it does not block live requests.</p>
       <table class="table">
         <thead>
           <tr><th>Category</th><th>Examples</th><th>Outcome</th></tr>
         </thead>
         <tbody>
-          <tr><td>Safety</td><td>Prompt injection detection, jailbreak blocking, toxicity filters.</td><td>Reduces unsafe responses and abuse.</td></tr>
-          <tr><td>Privacy</td><td>PII redaction, data residency enforcement, data minimization checks.</td><td>Prevents sensitive data leakage.</td></tr>
-          <tr><td>Integrity</td><td>Model version pinning, approval gates, drift detection.</td><td>Ensures predictable, traceable outputs.</td></tr>
-          <tr><td>Compliance</td><td>Policy packs mapped to SOC 2, ISO 27001, and AI RMF controls.</td><td>Shows adherence to internal and external standards.</td></tr>
+          <tr><td>Safety</td><td>Prompt injection detection, jailbreak blocking, toxicity filters.</td><td>Aims to reduce unsafe responses and abuse.</td></tr>
+          <tr><td>Privacy</td><td>PII redaction, data residency enforcement, data minimization checks.</td><td>Aims to reduce leakage of sensitive data.</td></tr>
+          <tr><td>Integrity</td><td>Model version pinning, approval gates, drift detection.</td><td>Supports traceable outputs.</td></tr>
+          <tr><td>Compliance</td><td>Policy packs mapped to SOC 2, ISO 27001, and AI RMF controls.</td><td>Supports evidence for internal and external standards.</td></tr>
         </tbody>
       </table>
 
       <div class="callout warn">
-        <strong>Tip:</strong> Start with monitor mode for new guardrails, then enforce after review with the owning team. Capture deviations as exceptions with end dates.
+        <strong>Tip:</strong> When you add a guardrail to your AI platform, start in its monitor mode. Turn on enforcement after a review with the owning team. Capture deviations as exceptions with end dates.
       </div>
     
       <!-- CloudSignals in practice -->
       <section class="guide-section" id="cloudsignals-in-practice" style="scroll-margin-top:80px;">
         <div class="callout primary" style="margin-bottom:16px;">
-          <strong>CloudSignals in practice —</strong> AiVRIC's Vision module enforces this AI governance policy through continuous monitoring, AI-native intelligence briefing, and configurable model controls. The AI Provider Configuration lets administrators define and govern which AI models are active, at what parameters, and for which users.
+          <strong>CloudSignals in practice —</strong> In CloudSignals, each workspace has its own AI provider and model setting, and its AI assistant uses that setting.
         </div>
         
       </section>
