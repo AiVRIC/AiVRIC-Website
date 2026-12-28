@@ -693,7 +693,7 @@ PLATFORM_OVERVIEW_CONTENT = """      <span class="badge">Documentation</span>
         </div>
         <div class="guide-card">
           <h3>AI safeguards</h3>
-          <p>Test for PII exfiltration, model hallucinations, prompt injection, unauthorized model access, and jailbreak attempts in real time.</p>
+          <p>Test for PII exfiltration, model hallucinations, prompt injection, unauthorized model access, and jailbreak attempts.</p>
         </div>
         <div class="guide-card">
           <h3>Custom rules</h3>
