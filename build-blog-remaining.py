@@ -243,7 +243,12 @@ def head_block(title, meta_desc, asset_prefix="assets/"):
 <meta property="og:title" content="{title} | AiVRIC">
 <meta property="og:description" content="{meta_desc}">
 <meta property="og:type" content="article">
-<link rel="icon" href="{asset_prefix}images/Aivric-favicon-logo.ico" type="image/x-icon">
+<link rel="icon" href="{asset_prefix}brand/site-icon/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="{asset_prefix}brand/site-icon/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="{asset_prefix}brand/site-icon/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="icon" href="{asset_prefix}brand/site-icon/favicon-16.png" type="image/png" sizes="16x16">
+<link rel="apple-touch-icon" href="{asset_prefix}brand/site-icon/apple-touch-icon.png">
+<link rel="manifest" href="{asset_prefix}brand/site-icon/site.webmanifest">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
 <link href="{asset_prefix}css/aivric-preloader.css" rel="stylesheet">
