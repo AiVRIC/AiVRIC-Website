@@ -88,7 +88,7 @@ body.su-page {
 }
 .su-search-box i { color: #64748b; font-size: 15px; flex-shrink: 0; }
 .su-search-box input {
-  flex: 1; background: transparent; border: none; outline: none;
+  flex: 1; min-width: 0; background: transparent; border: none; outline: none;
   color: #f8fafc; font-size: 15px; font-family: inherit;
 }
 .su-search-box input::placeholder { color: #475569; }
