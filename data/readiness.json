@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-30",
   "capabilities": [
     {
       "key": "client-vision",
@@ -24,7 +24,7 @@
     {
       "key": "aisignals",
       "name": "AISignals",
-      "label": "Available now"
+      "label": "Beta, by arrangement"
     },
     {
       "key": "aire",
