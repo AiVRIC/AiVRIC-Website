@@ -41,7 +41,7 @@ window.CVH_CONTENT = {
   ACC_START: {
     items: [
       { t: '1. A partner call.', d: 'Bring two or three clients. We’ll show you Client Vision running their programs side by side, and walk you through buying direct or joining the Service Delivery Partner Program.', img: 'partner/partner-1.jpg' },
-      { t: '2. Your brand goes on.', d: 'Your logo, name and colors, set up with you at onboarding, plus your domain and your sign-in page. A dedicated onboarding session, a sandbox for client demos, and your partner portal.', img: 'partner/partner-2.jpg' },
+      { t: '2. Your brand goes on.', d: 'Your logo, name and colors, set up with you at onboarding, plus your domain and your sign-in page. A dedicated onboarding session and a sandbox for client demos.', img: 'partner/partner-2.jpg' },
       { t: '3. Your first clients, in their own workspaces.', d: 'Each client sealed in its own workspace on your console. Connect a client’s cloud with read-only connectors and their first posture arrives with the first sync.', img: 'partner/partner-3.jpg' },
       { t: '4. Your first business review.', d: 'A board report you can freeze and print, with your name on the cover, and a trust page to share when it counts.', img: 'partner/partner-4.jpg' }
     ]
